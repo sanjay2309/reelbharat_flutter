@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>397969769986-nbi05jl0rasj5k6tdtlrtornukiln6on.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.397969769986-nbi05jl0rasj5k6tdtlrtornukiln6on</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>397969769986-4ft7j49r9qqbrd15kdh0hauv2daknu29.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyBhI6LrxrFrhF69YL8rkdleEK-45DbqXbg</string>
+	<key>GCM_SENDER_ID</key>
+	<string>397969769986</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.reelbharat.app</string>
+	<key>PROJECT_ID</key>
+	<string>reel-bharat-407fb</string>
+	<key>STORAGE_BUCKET</key>
+	<string>reel-bharat-407fb.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:397969769986:ios:4a4a6c13a98f1296e3891b</string>
+</dict>
+</plist>

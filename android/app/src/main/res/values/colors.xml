@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Adaptive launcher icon background. White so the icon fills the launcher's
+         icon shape edge to edge, the same visual size as other apps' icons. -->
+    <color name="ic_launcher_background">#FFFFFFFF</color>
+</resources>

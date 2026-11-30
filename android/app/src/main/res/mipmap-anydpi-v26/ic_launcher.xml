@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Adaptive icon (API 26+). Declaring this is what stops the launcher from
+     wrapping a legacy bitmap in its own plate (the grey-edged square). The white
+     background fills the launcher's icon shape edge to edge; the foreground keeps
+     the logo inside the 72dp safe zone so no mask can crop it. -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/ic_launcher_background" />
+    <foreground android:drawable="@mipmap/ic_launcher_foreground" />
+</adaptive-icon>

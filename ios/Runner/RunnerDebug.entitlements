@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Debug builds are signed with a development provisioning profile, which
+	     only carries the development APNs environment. Claiming "production"
+	     here makes APNs registration fail, and Firebase phone auth then falls
+	     back to the reCAPTCHA browser round trip instead of silent-push
+	     verification. Release/Profile keep Runner.entitlements (production). -->
+	<key>aps-environment</key>
+	<string>development</string>
+</dict>
+</plist>

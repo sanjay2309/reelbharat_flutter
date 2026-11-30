@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help &amp; Support — ReelBharat</title>
+<meta name="description" content="ReelBharat help centre: contact details, and step-by-step answers on accounts and OTP, creating reels, listings, chat, notifications, subscription plans, boosts, payments, refunds, reporting, safety, account deletion and troubleshooting.">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+
+<!--
+  ============================================================================
+  STILL TO FILL BEFORE PUBLISHING:
+    reelbharatapp@gmail.com  Grievance Officer, a named individual
+                                (IT Rules 2021 / DPDP Act 2023)
+
+  ALSO CONFIRM anything marked class="edit" (dashed underline).
+  ============================================================================
+-->
+
+<style>
+  :root{
+    --bg:#F5F6F8;
+    --card:#FFFFFF;
+    --fg:#161A24;
+    --muted-fg:#5A6270;
+    --border:#DDE1E8;
+    --soft:#E8EAEF;
+    --brand:#E85D2C;
+    --brand-strong:#C24418;
+    --link:#C24418;
+    --band:#E85D2C;
+    --band-fg:#FFFFFF;
+    --note-bg:#FDF1EB;
+    --note-border:#F0BFA5;
+    --warn-bg:#FEF3F2;
+    --warn-border:#F3B9B4;
+    --code-bg:#EDEFF3;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#101319;
+      --card:#171B23;
+      --fg:#ECEEF3;
+      --muted-fg:#A6AEBD;
+      --border:#2C3240;
+      --soft:#232936;
+      --brand:#FF7A4D;
+      --brand-strong:#FF9068;
+      --link:#FF9068;
+      --band:#B8461F;
+      --band-fg:#FFFFFF;
+      --note-bg:#241A15;
+      --note-border:#5A3524;
+      --warn-bg:#2A1918;
+      --warn-border:#5E2E2B;
+      --code-bg:#212734;
+    }
+  }
+
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background-color:var(--bg);
+    color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+    font-size:17px;
+    line-height:1.7;
+    overflow-wrap:break-word;
+    word-wrap:break-word;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:760px;
+    margin:0 auto;
+    padding:0 20px;
+  }
+  .band{
+    background-color:var(--band);
+    height:6px;
+    width:100%;
+  }
+
+  header.site-header{
+    background-color:var(--card);
+    border-bottom:1px solid var(--border);
+    padding:26px 0 24px;
+  }
+  .brand{
+    margin:0 0 10px;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--brand);
+  }
+  h1{
+    margin:0 0 12px;
+    font-size:30px;
+    line-height:1.25;
+    letter-spacing:-.01em;
+    font-weight:700;
+  }
+  .meta{
+    margin:0;
+    color:var(--muted-fg);
+    font-size:15px;
+    line-height:1.6;
+  }
+  .meta strong{color:var(--fg);font-weight:600;}
+
+  main{padding:8px 0 4px;}
+
+  nav.toc{
+    background-color:var(--card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:18px 20px 20px;
+    margin:26px 0 34px;
+  }
+  nav.toc h2{
+    margin:0 0 10px;
+    padding:0;
+    border:0;
+    font-size:14px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--muted-fg);
+    font-weight:700;
+  }
+  nav.toc ol{
+    margin:0;
+    padding-left:1.3em;
+    font-size:16px;
+    line-height:1.65;
+  }
+  nav.toc li{margin:3px 0;}
+
+  h2{
+    margin:42px 0 12px;
+    padding-top:16px;
+    border-top:1px solid var(--border);
+    font-size:22px;
+    line-height:1.3;
+    font-weight:700;
+    letter-spacing:-.005em;
+    scroll-margin-top:16px;
+  }
+  h2 .num{color:var(--brand);}
+  h3{
+    margin:26px 0 8px;
+    font-size:17px;
+    font-weight:700;
+    line-height:1.4;
+    scroll-margin-top:16px;
+  }
+  h4{
+    margin:20px 0 6px;
+    font-size:15px;
+    font-weight:700;
+    line-height:1.4;
+    scroll-margin-top:16px;
+  }
+  p{margin:0 0 16px;}
+  ul,ol{margin:0 0 16px;padding-left:1.35em;}
+  li{margin:0 0 9px;}
+  li>ul,li>ol{margin-top:9px;}
+  strong{font-weight:650;}
+
+  a{color:var(--link);text-decoration:underline;text-underline-offset:2px;}
+  a:hover{color:var(--brand);}
+  a:focus-visible{
+    outline:2px solid var(--brand);
+    outline-offset:2px;
+    border-radius:3px;
+    text-decoration:none;
+  }
+
+  .note,.warn{
+    border-radius:12px;
+    padding:16px 18px;
+    margin:0 0 20px;
+    font-size:16px;
+  }
+  .note{background-color:var(--note-bg);border:1px solid var(--note-border);}
+  .warn{background-color:var(--warn-bg);border:1px solid var(--warn-border);}
+  .note p:last-child,.warn p:last-child,.note ul:last-child,.warn ul:last-child{margin-bottom:0;}
+
+  .tok{
+    display:inline-block;
+    background-color:var(--code-bg);
+    border:1px solid var(--border);
+    border-radius:5px;
+    padding:0 5px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:.88em;
+    line-height:1.5;
+    white-space:nowrap;
+  }
+
+  .path{
+    font-weight:650;
+    background-color:var(--soft);
+    border-radius:5px;
+    padding:1px 6px;
+  }
+
+  /* Values the owner should confirm before publishing. */
+  .edit{
+    border-bottom:1px dashed var(--brand);
+    padding-bottom:1px;
+  }
+
+  /* ---- Contact card ---- */
+  .contact-card{
+    background-color:var(--card);
+    border:1px solid var(--border);
+    border-left:4px solid var(--brand);
+    border-radius:12px;
+    padding:20px 22px;
+    margin:0 0 22px;
+  }
+  .contact-card h3{margin-top:0;}
+  dl.contact{
+    margin:0;
+    display:grid;
+    grid-template-columns:auto 1fr;
+    gap:8px 16px;
+    align-items:baseline;
+  }
+  dl.contact dt{
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+    color:var(--muted-fg);
+    line-height:1.5;
+  }
+  dl.contact dd{margin:0;}
+  /* A real address / long email must wrap rather than push the page sideways. */
+  dl.contact .tok{white-space:normal;}
+  @media (max-width:480px){
+    dl.contact{grid-template-columns:1fr;gap:2px;}
+    dl.contact dd{margin:0 0 12px;}
+    dl.contact dd:last-child{margin-bottom:0;}
+  }
+
+  /* ---- FAQ disclosure ---- */
+  details.faq{
+    background-color:var(--card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    margin:0 0 12px;
+    scroll-margin-top:16px;
+  }
+  details.faq > summary{
+    display:block;
+    list-style:none;
+    cursor:pointer;
+    padding:14px 46px 14px 18px;
+    position:relative;
+    font-size:17px;
+    font-weight:650;
+    line-height:1.5;
+    border-radius:12px;
+  }
+  details.faq > summary::-webkit-details-marker{display:none;}
+  details.faq > summary::after{
+    content:"\002B";           /* + */
+    position:absolute;
+    right:16px;
+    top:50%;
+    transform:translateY(-50%);
+    width:24px;
+    height:24px;
+    line-height:22px;
+    text-align:center;
+    font-size:19px;
+    font-weight:700;
+    color:var(--band-fg);
+    background-color:var(--brand);
+    border-radius:6px;
+  }
+  details.faq[open] > summary::after{content:"\2212";}  /* minus */
+  details.faq[open] > summary{border-bottom:1px solid var(--border);border-radius:12px 12px 0 0;}
+  details.faq > summary:hover{color:var(--brand-strong);}
+  details.faq > summary:focus-visible{
+    outline:2px solid var(--brand);
+    outline-offset:-2px;
+  }
+  .faq-body{padding:16px 18px 4px;}
+  .faq-body > :last-child{margin-bottom:16px;}
+
+  ol.steps{counter-reset:none;}
+  ol.steps li{margin-bottom:10px;}
+
+  footer.site-footer{
+    margin-top:48px;
+    border-top:1px solid var(--border);
+    background-color:var(--card);
+    padding:26px 0 40px;
+    color:var(--muted-fg);
+    font-size:15px;
+  }
+  footer.site-footer p{margin:0 0 10px;}
+  footer.site-footer ul{
+    list-style:none;
+    padding:0;
+    margin:0 0 14px;
+  }
+  footer.site-footer li{margin:0 0 7px;}
+
+  @media (max-width:480px){
+    body{font-size:16px;}
+    h1{font-size:26px;}
+    h2{font-size:20px;}
+    .wrap{padding:0 16px;}
+    details.faq > summary{font-size:16px;padding-right:44px;}
+  }
+
+  /* Everything stays readable on paper, including collapsed answers. */
+  @media print{
+    body{background-color:#FFFFFF;color:#000000;font-size:12pt;}
+    .band,nav.toc{display:none;}
+    details.faq{border:1px solid #999999;break-inside:avoid;}
+    details.faq > summary{padding-right:18px;}
+    details.faq > summary::after{display:none;}
+    details.faq > summary ~ *{display:block !important;}
+    .faq-body{display:block !important;}
+    a{color:#000000;}
+  }
+</style>
+</head>
+<body>
+
+<div class="band" role="presentation"></div>
+
+<header class="site-header">
+  <div class="wrap">
+    <p class="brand">ReelBharat &middot; India&rsquo;s Own Reel Market</p>
+    <h1>Help &amp; Support</h1>
+    <p class="meta">
+      <strong>Last updated:</strong> 1 August 2026<br>
+      Support for the ReelBharat mobile app on Android and iOS
+      (<span class="tok">com.reelbharat.app</span>).
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <p>
+    <strong>ReelBharat</strong> is a video-first buy-and-sell marketplace for India. Sellers create
+    short vertical video ads &mdash; <em>reels</em> &mdash; for their products and services, and
+    buyers scroll the reel feed, filter by category, search, save listings and chat with the seller
+    inside the app. Made in India.
+  </p>
+
+  <p>
+    This page is the ReelBharat help centre. Start with the answers below &mdash; most questions are
+    solved in a step or two. If you still need us, the contact details are right here at the top.
+  </p>
+
+  <!-- ================= CONTACT ================= -->
+  <h2 id="contact"><span class="num">1.</span> Contact the support team</h2>
+
+  <div class="contact-card">
+    <h3 id="contact-details">How to reach us</h3>
+    <dl class="contact">
+      <dt>Email</dt>
+      <dd><a href="mailto:reelbharatapp@gmail.com">reelbharatapp@gmail.com</a></dd>
+
+      <dt>Phone</dt>
+      <dd><a href="tel:+919016060691">+91 90160 60691</a></dd>
+
+      <dt>Hours</dt>
+      <!-- EDITABLE: confirm your real support hours before publishing. -->
+      <dd><span class="edit">Monday to Saturday, 10:00 to 19:00 IST</span> (excluding public holidays)</dd>
+
+      <dt>Response</dt>
+      <!-- EDITABLE: change this commitment to one you can actually meet. -->
+      <dd>We aim to reply to every request <span class="edit">within 1&ndash;2 business days</span></dd>
+
+      <dt>Operated by</dt>
+      <dd>RP Solution LLP, Ahmedabad, Gujarat, India</dd>
+    </dl>
+  </div>
+
+  <h3 id="in-app-support">Raise a request from inside the app</h3>
+
+  <p>
+    You can also write to us without leaving ReelBharat. Open
+    <span class="path">Profile &rarr; Help &amp; Support</span> and fill in the short form. It asks
+    for your <strong>name</strong>, <strong>email address</strong>, a <strong>subject</strong> and
+    your <strong>message</strong>, and sends them straight to the support team. We reply to the email
+    address you enter, so please double-check it before you tap submit.
+  </p>
+
+  <div class="note">
+    <p>
+      <strong>To help us fix things faster,</strong> include: your registered phone number, your
+      device and OS version (for example &ldquo;iPhone 13, iOS 18&rdquo; or &ldquo;Redmi Note 12,
+      Android 14&rdquo;), the app version, what you were doing when the problem happened, and a
+      screenshot or screen recording if you have one. For anything involving money, also send the
+      payment details listed in section&nbsp;<a href="#payments">10</a>.
+    </p>
+  </div>
+
+  <nav class="toc" aria-label="On this page">
+    <h2 id="on-this-page">On this page</h2>
+    <ol>
+      <li><a href="#contact">Contact the support team</a></li>
+      <li><a href="#getting-started">Getting started and creating an account</a></li>
+      <li><a href="#otp">Phone verification and OTP problems</a></li>
+      <li><a href="#signing-in">Signing in and passwords</a></li>
+      <li><a href="#create-reel">Creating a reel, step by step</a></li>
+      <li><a href="#reel-problems">Reel processing, watermark and downloads</a></li>
+      <li><a href="#listings">Listings, search and saved items</a></li>
+      <li><a href="#chat">Chatting with a buyer or seller</a></li>
+      <li><a href="#notifications">Notifications</a></li>
+      <li><a href="#plans">Subscription Plans and Boost</a></li>
+      <li><a href="#payments">Payments, failed payments and refunds</a></li>
+      <li><a href="#reporting">Reporting a reel and staying safe</a></li>
+      <li><a href="#updating">Updating the app</a></li>
+      <li><a href="#delete-account">Deleting your account</a></li>
+      <li><a href="#privacy-requests">Your data and privacy requests</a></li>
+      <li><a href="#troubleshooting">Known issues and troubleshooting</a></li>
+      <li><a href="#grievance">Grievance redressal and escalation</a></li>
+    </ol>
+  </nav>
+
+  <!-- ================= GETTING STARTED ================= -->
+  <h2 id="getting-started"><span class="num">2.</span> Getting started and creating an account</h2>
+
+  <details class="faq" id="faq-create-account">
+    <summary>How do I create a ReelBharat account?</summary>
+    <div class="faq-body">
+      <ol class="steps">
+        <li>Install ReelBharat from Google Play or the App Store and open it.</li>
+        <li>Swipe through the intro screens and tap <strong>Create Account</strong> (or
+            <strong>Sign Up</strong> from the login screen).</li>
+        <li>Choose your account type: <strong>Individual</strong> or <strong>Business</strong>. If
+            you pick Business you will also be asked for your <strong>business name</strong>.</li>
+        <li>Enter your <strong>full name</strong> and your <strong>10-digit phone number</strong>.</li>
+        <li>Choose your <strong>State</strong> and then your <strong>Area</strong>. Start typing and
+            pick from the suggestion list.</li>
+        <li>Set a <strong>password</strong>, then verify your phone number with the OTP we send by
+            SMS.</li>
+      </ol>
+      <p>That is it &mdash; you land on the reel feed and can browse, search, save and chat.</p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-location">
+    <summary>Does the app track my location?</summary>
+    <div class="faq-body">
+      <p>
+        <strong>No.</strong> ReelBharat never asks for your device GPS and never requests a location
+        permission. Your <strong>State</strong> and <strong>Area</strong> are simply text you pick
+        yourself from a suggestion list, so buyers can find listings near them. You can change them
+        at any time from <span class="path">Profile &rarr; Edit Profile</span>.
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-individual-vs-business">
+    <summary>Individual or Business &mdash; which should I choose?</summary>
+    <div class="faq-body">
+      <ul>
+        <li><strong>Individual</strong> &mdash; you are selling your own items occasionally.</li>
+        <li><strong>Business</strong> &mdash; you sell products or services commercially. You supply
+            a business name, which is shown on your listings.</li>
+      </ul>
+      <p>If you chose the wrong type, write to us at reelbharatapp@gmail.com from
+         the email on your account and we will help you switch.</p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-edit-profile">
+    <summary>How do I change my name, photo, State or Area?</summary>
+    <div class="faq-body">
+      <p>
+        Open <span class="path">Profile</span> and tap <strong>Edit Profile</strong>. You can update
+        your profile photo, your name, your business name and your State and Area there. You can also
+        set which categories you care about under <strong>category preferences</strong>, and switch
+        the app between <strong>Light</strong>, <strong>Dark</strong> and <strong>System</strong>
+        appearance from <span class="path">Profile &rarr; Settings</span>.
+      </p>
+      <p>Your phone number is your login identity. To change it, contact support.</p>
+    </div>
+  </details>
+
+  <!-- ================= OTP ================= -->
+  <h2 id="otp"><span class="num">3.</span> Phone verification and OTP problems</h2>
+
+  <p>
+    ReelBharat verifies your phone number with a one-time password (OTP) sent by SMS. This keeps fake
+    sellers off the marketplace, so verification cannot be skipped.
+  </p>
+
+  <details class="faq" id="faq-otp-not-arriving">
+    <summary>My OTP has not arrived. What do I do?</summary>
+    <div class="faq-body">
+      <p>Work through this list in order &mdash; one of these fixes it almost every time.</p>
+      <ol class="steps">
+        <li><strong>Check the number.</strong> Go back one screen and confirm every digit of the
+            10-digit number. A single wrong digit sends the SMS to a stranger.</li>
+        <li><strong>Check your signal.</strong> SMS needs mobile network coverage, not Wi-Fi. Step
+            outside, or turn flight mode on and off to re-register on the network.</li>
+        <li><strong>Wait for the resend timer.</strong> The screen counts down for
+            <strong>30 seconds</strong>; when it reaches zero, tap <strong>Resend Code</strong>.
+            Delivery can take up to a minute at busy times.</li>
+        <li><strong>Look in your filtered messages.</strong> Many phones move messages from unknown
+            senders into a separate tab &mdash; &ldquo;Spam&rdquo;, &ldquo;Blocked&rdquo;,
+            &ldquo;Promotions&rdquo;, or on iPhone <em>Unknown Senders</em> in the Messages app.</li>
+        <li><strong>Check your balance and DND settings.</strong> A fully blocked DND profile or a
+            suspended prepaid connection can stop transactional SMS.</li>
+        <li><strong>Restart the phone</strong> and try once more. Stuck SMS often arrive right
+            after a restart.</li>
+      </ol>
+      <p>
+        Still nothing after two or three attempts? Email
+        reelbharatapp@gmail.com with the phone number you are trying to verify,
+        your operator, your device model and the approximate time you requested the code.
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-otp-invalid">
+    <summary>It says the OTP is invalid or expired</summary>
+    <div class="faq-body">
+      <ul>
+        <li>Codes are short-lived. If you waited a while, tap <strong>Resend Code</strong> and use
+            the <em>newest</em> SMS &mdash; an older code will not work.</li>
+        <li>If you requested several codes, only the most recent one is valid.</li>
+        <li>Type the digits yourself rather than pasting, in case extra spaces were copied.</li>
+        <li>Check the phone&rsquo;s date and time are set to automatic. A badly wrong clock can break
+            verification.</li>
+      </ul>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-wrong-number">
+    <summary>I entered the wrong phone number</summary>
+    <div class="faq-body">
+      <p>
+        Tap the back arrow on the OTP screen to return to the previous step, correct the number and
+        request a fresh code. If an account was already created against the wrong number, contact
+        reelbharatapp@gmail.com before creating a second account.
+      </p>
+    </div>
+  </details>
+
+  <!-- ================= SIGNING IN ================= -->
+  <h2 id="signing-in"><span class="num">4.</span> Signing in and passwords</h2>
+
+  <details class="faq" id="faq-login">
+    <summary>How do I log in?</summary>
+    <div class="faq-body">
+      <p>
+        On the login screen enter your registered <strong>10-digit phone number</strong> and your
+        <strong>password</strong>, then tap <strong>Sign In</strong>. If you see
+        &ldquo;Network error&rdquo;, check your internet connection and try again.
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-forgot-password">
+    <summary>I forgot my password</summary>
+    <div class="faq-body">
+      <ol class="steps">
+        <li>On the login screen tap <strong>Forgot Password?</strong></li>
+        <li>Enter your registered 10-digit phone number and tap <strong>Send OTP</strong>.</li>
+        <li>Enter the OTP from the SMS to confirm it is you.</li>
+        <li>Set a new password and confirm it, then sign in with the new password.</li>
+      </ol>
+      <p>If the OTP does not arrive, follow section&nbsp;<a href="#otp">3</a> first.</p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-change-password">
+    <summary>How do I change my password?</summary>
+    <div class="faq-body">
+      <p>
+        Go to <span class="path">Profile &rarr; Settings &rarr; Change Password</span>, enter your
+        current password and the new one. Use a password you do not reuse anywhere else, and never
+        share it &mdash; ReelBharat staff will never ask you for your password or your OTP.
+      </p>
+    </div>
+  </details>
+
+  <!-- ================= CREATE REEL ================= -->
+  <h2 id="create-reel"><span class="num">5.</span> Creating a reel, step by step</h2>
+
+  <details class="faq" id="faq-make-reel">
+    <summary>How do I create and publish a reel?</summary>
+    <div class="faq-body">
+      <ol class="steps">
+        <li>Tap <strong>Post</strong> (the <strong>+</strong> button) in the bottom bar.</li>
+        <li><strong>Category</strong> &mdash; choose the category your item belongs to. This decides
+            which detail fields you are asked for.</li>
+        <li><strong>Details</strong> &mdash; fill in the fields for that category, such as title,
+            description, price and location.</li>
+        <li><strong>Video</strong> &mdash; record a new video with the camera or pick one from your
+            gallery, and choose a template.</li>
+        <li><strong>Script</strong> &mdash; generate a spoken script with AI from your listing
+            details, then edit the wording until you are happy with it.</li>
+        <li><strong>Voice</strong> &mdash; choose the voiceover language (<strong>English</strong>,
+            <strong>Hindi</strong> or <strong>Gujarati</strong>) and generate the voiceover. The app
+            then merges the voiceover with your video and adds subtitles and the watermark.</li>
+        <li><strong>Publish</strong> &mdash; review the finished reel and publish it. It appears in
+            the feed and under <span class="path">Profile &rarr; My Listings</span>.</li>
+      </ol>
+      <p>
+        Prefer to do it yourself? There is also a simpler path &mdash;
+        <strong>Category &rarr; Details &rarr; Upload &rarr; Preview</strong> &mdash; where you
+        publish your own video with no AI script or voiceover.
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-subscribe-to-post">
+    <summary>It says &ldquo;Please subscribe to create reels&rdquo;</summary>
+    <div class="faq-body">
+      <p>
+        Publishing new reels needs an active subscription plan. The app sends you to
+        <strong>Subscription Plans</strong> so you can pick one &mdash; see
+        section&nbsp;<a href="#plans">10</a>. Browsing, searching, saving and chatting do not need a
+        plan, and <strong>editing a listing you already published is never blocked</strong>.
+      </p>
+      <p>
+        Your plan screen shows how many reels you have used out of your allowance
+        (for example <em>reels 3/10</em>).
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-video-length">
+    <summary>&ldquo;Video must be N seconds or less&rdquo;</summary>
+    <div class="faq-body">
+      <p>
+        Reel length is capped by your plan &mdash; typically <strong>45</strong>,
+        <strong>60</strong> or <strong>90&nbsp;seconds</strong>. If your clip is longer than your
+        plan allows, trim it in your phone&rsquo;s gallery or camera app first, then pick it again.
+        Upgrading to a longer-duration plan raises the limit.
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-ai-quality">
+    <summary>The AI script or voiceover is not right</summary>
+    <div class="faq-body">
+      <ul>
+        <li>The script is generated from the details you entered, so better details give a better
+            script. Add a clear title, a real description and a price.</li>
+        <li>You can <strong>edit the script text</strong> before generating the voiceover &mdash;
+            fix names, prices or pronunciation there.</li>
+        <li>Regenerate the voiceover after editing the script; the audio always follows the script
+            you last saved.</li>
+        <li>Script and voiceover generation need internet. On a weak connection they can fail &mdash;
+            switch to a stronger network and try again.</li>
+      </ul>
+    </div>
+  </details>
+
+  <!-- ================= REEL PROBLEMS ================= -->
+  <h2 id="reel-problems"><span class="num">6.</span> Reel processing, watermark and downloads</h2>
+
+  <details class="faq" id="faq-processing-slow">
+    <summary>My reel is taking a long time, or processing failed</summary>
+    <div class="faq-body">
+      <p>
+        Merging the voiceover with your video, aligning the subtitles and adding the watermark all
+        happen <strong>on your phone</strong>, so it takes real time and real battery. The usual
+        causes of a slow or failed export are:
+      </p>
+      <ul>
+        <li><strong>A long or very high-resolution video.</strong> A 90-second 4K clip takes far
+            longer than a 30-second 1080p one.</li>
+        <li><strong>A weak or dropping network</strong> during the script, voiceover or upload
+            steps.</li>
+        <li><strong>Low free storage.</strong> The app writes temporary files while it works. Keep
+            at least 1&ndash;2&nbsp;GB free.</li>
+        <li><strong>Leaving the screen or locking the phone</strong> mid-way, or a battery saver that
+            suspends the app in the background.</li>
+      </ul>
+      <p>
+        What to do: stay on the screen with the phone unlocked and plugged in if possible, close
+        other heavy apps, free up storage, and retry on a stable Wi-Fi connection. If it still fails,
+        send us the category, the approximate video length, your device model and OS version, and a
+        screenshot of the error.
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-watermark">
+    <summary>Why is there a ReelBharat watermark on my video?</summary>
+    <div class="faq-body">
+      <p>
+        Every reel is branded with the small ReelBharat mark in the <strong>bottom-right</strong>
+        corner. It is applied automatically during export and it is what identifies a genuine
+        ReelBharat reel when your video is shared elsewhere.
+      </p>
+      <p>
+        Depending on the plan you hold, downloads of your finished reel may be saved
+        <strong>without</strong> the watermark. Check the plan details on the
+        <strong>Subscription Plans</strong> screen before subscribing if a clean download matters to
+        you.
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-download">
+    <summary>How do I save a reel to my phone gallery?</summary>
+    <div class="faq-body">
+      <p>
+        Tap <strong>Download</strong> on the reel &mdash; on the preview screen at the end of
+        creation, or on any of your reels under
+        <span class="path">Profile &rarr; My Listings</span>. When it finishes you will see
+        <em>Download complete</em> and the video appears in your phone&rsquo;s gallery or Photos app.
+      </p>
+      <ul>
+        <li>The first download will ask for permission to save to your photo library &mdash; allow
+            it, or the save will fail silently.</li>
+        <li>On Android&nbsp;10 and older the app needs storage permission for this; see
+            section&nbsp;<a href="#troubleshooting">16</a>.</li>
+        <li>Downloading re-encodes the video, so give it a few moments on longer reels.</li>
+      </ul>
+    </div>
+  </details>
+
+  <!-- ================= LISTINGS ================= -->
+  <h2 id="listings"><span class="num">7.</span> Listings, search and saved items</h2>
+
+  <details class="faq" id="faq-edit-listing">
+    <summary>How do I edit, repost or delete a listing?</summary>
+    <div class="faq-body">
+      <p>Open <span class="path">Profile &rarr; My Listings</span>. Each listing has buttons for:</p>
+      <ul>
+        <li><strong>Edit</strong> &mdash; change the title, description, price and other category
+            details without re-recording the video.</li>
+        <li><strong>Repost</strong> &mdash; publish the same item again as a fresh reel.</li>
+        <li><strong>Boost</strong> &mdash; buy extra visibility for that listing
+            (section&nbsp;<a href="#plans">10</a>).</li>
+        <li><strong>Delete</strong> &mdash; remove the listing. You will be asked to confirm, and
+            this cannot be undone.</li>
+      </ul>
+      <p>Sold the item? Delete the listing so buyers stop messaging you about it.</p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-search">
+    <summary>How do I search and filter?</summary>
+    <div class="faq-body">
+      <ul>
+        <li>Tap <strong>Search</strong> in the bottom bar and type what you are looking for. Your
+            recent searches and what is trending are shown below the box.</li>
+        <li>Tap <strong>Filters</strong> to narrow results by <strong>State</strong>,
+            <strong>Area</strong> and <strong>Category</strong>, then tap <strong>Apply</strong>.
+            <strong>Clear</strong> resets them.</li>
+        <li>Select a State before choosing an Area &mdash; areas are listed within the State you
+            picked.</li>
+        <li>On the home feed you can also swipe the category slider at the top to filter the reel
+            feed.</li>
+      </ul>
+      <p>
+        No results? Widen the filters, spell the item differently, or try a broader word
+        (&ldquo;sofa&rdquo; instead of a brand name).
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-saved">
+    <summary>How do I save a listing for later?</summary>
+    <div class="faq-body">
+      <p>
+        Tap the <strong>bookmark</strong> icon on a reel or on the listing detail screen. Everything
+        you save is in <span class="path">Profile &rarr; Saved Listings</span>. Tap the bookmark
+        again to remove it. If a saved listing disappears, the seller has deleted it.
+      </p>
+    </div>
+  </details>
+
+  <!-- ================= CHAT ================= -->
+  <h2 id="chat"><span class="num">8.</span> Chatting with a buyer or seller</h2>
+
+  <details class="faq" id="faq-start-chat">
+    <summary>How do I message a seller?</summary>
+    <div class="faq-body">
+      <p>
+        Open the listing and start the conversation from there. All of your conversations live under
+        the <strong>Inbox</strong> tab in the bottom bar. Chat is real-time, and you can send text
+        and images from your gallery. Where the seller has made a phone number available, a call
+        button is shown too.
+      </p>
+      <p>
+        Messages not sending? Chat needs a live internet connection &mdash; if you see
+        &ldquo;Could not send message&rdquo;, check your connection, then reopen the conversation.
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-chat-safety">
+    <summary>Chat safety &mdash; please read before you deal</summary>
+    <div class="faq-body">
+      <ul>
+        <li><strong>Keep the conversation in the app.</strong> Someone who immediately pushes you to
+            another messaging app is a warning sign.</li>
+        <li><strong>Never share</strong> your password, OTP, full bank details, card number, CVV or
+            UPI PIN with anyone. No genuine buyer or seller ever needs them, and neither does
+            ReelBharat.</li>
+        <li><strong>Do not pay in advance</strong> for an item you have not seen &mdash; not as a
+            &ldquo;booking&rdquo;, &ldquo;token&rdquo;, &ldquo;delivery charge&rdquo; or
+            &ldquo;GST&rdquo;.</li>
+        <li>Be careful with anyone who is in a hurry, refuses a call or a video call, or has a story
+            about being posted far away.</li>
+        <li>Someone who asks you to <em>scan a QR code to receive money</em> is trying to take money
+            from you. Scanning a QR code only ever <strong>sends</strong> money.</li>
+      </ul>
+      <p>
+        If a conversation turns abusive or looks like a scam, <strong>report the reel</strong>
+        (section&nbsp;<a href="#reporting">12</a>) and email us at
+        reelbharatapp@gmail.com with screenshots. Our team can act on the account
+        behind it.
+      </p>
+    </div>
+  </details>
+
+  <!-- ================= NOTIFICATIONS ================= -->
+  <h2 id="notifications"><span class="num">9.</span> Notifications</h2>
+
+  <details class="faq" id="faq-notifications">
+    <summary>I am not getting notifications</summary>
+    <div class="faq-body">
+      <p>
+        ReelBharat sends push notifications for new chat messages and account activity. Your
+        in-app history is under <span class="path">Profile &rarr; Notifications</span>.
+      </p>
+      <p>If you declined the permission, or notifications stopped arriving:</p>
+      <ul>
+        <li><strong>iPhone / iPad:</strong> Settings app &rarr; Notifications &rarr;
+            <strong>ReelBharat</strong> &rarr; turn on <em>Allow Notifications</em>. Also check
+            Focus and Do Not Disturb.</li>
+        <li><strong>Android:</strong> Settings &rarr; Apps &rarr; <strong>ReelBharat</strong> &rarr;
+            Notifications &rarr; turn them on. Then check Battery &rarr; allow background activity
+            (unrestricted), because aggressive battery savers on some Indian handsets stop push
+            messages.</li>
+        <li>Force-close and reopen the app afterwards so it can register again.</li>
+      </ul>
+    </div>
+  </details>
+
+  <!-- ================= PLANS ================= -->
+  <h2 id="plans"><span class="num">10.</span> Subscription Plans and Boost</h2>
+
+  <details class="faq" id="faq-subscription">
+    <summary>What is a Subscription Plan and how do I buy one?</summary>
+    <div class="faq-body">
+      <p>
+        A subscription lets you publish reels. Each plan states its price, how long it lasts and
+        what you get &mdash; how many reels you can post, the maximum reel length, and the other
+        features listed on the plan card.
+      </p>
+      <ol class="steps">
+        <li>Go to <span class="path">Profile &rarr; Subscription Plans</span>.</li>
+        <li>Compare the plans and select one.</li>
+        <li>Tap <strong>Buy Plan</strong> (iPhone and iPad) or <strong>Subscribe Now</strong>
+            (Android) and complete the payment.</li>
+        <li>Your active plan and your usage (<em>reels used / total</em>) are shown at the top of
+            the same screen.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-boost">
+    <summary>What does Boost do?</summary>
+    <div class="faq-body">
+      <p>
+        <strong>Boost</strong> buys extra visibility for one listing, so more buyers see it. Open
+        <span class="path">Profile &rarr; My Listings</span>, tap <strong>Boost</strong> on the
+        listing, choose a boost plan (they differ by duration, number of reels and validity), then
+        tap <strong>Buy Boost</strong> (iPhone and iPad) or <strong>Pay &amp; boost</strong>
+        (Android). Once it is active the listing carries a
+        <strong>Boosted</strong> badge.
+      </p>
+      <p>
+        A boost improves how prominently your listing is shown for its period. It cannot guarantee a
+        sale, a fixed number of views or any particular buyer response.
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-billing">
+    <summary>How does billing work?</summary>
+    <div class="faq-body">
+      <ul>
+        <li><strong>On iPhone and iPad</strong>, plans and boosts are bought only through Apple
+            In-App Purchase and are billed by Apple to your Apple Account, at the price the App Store
+            shows you.</li>
+        <li><strong>On Android</strong>, payments are processed by Razorpay, and prices are in
+            <strong>Indian Rupees (INR)</strong>.</li>
+        <li>You pay <strong>per plan purchase</strong>, for the period shown on the plan. Plans are
+            one-time purchases and do not renew automatically &mdash; when a plan ends, you buy again
+            if you want to keep publishing.</li>
+        <li>Your plan applies from the moment activation succeeds until its end date.</li>
+        <li>Taxes, where applicable, are as shown at checkout.</li>
+      </ul>
+      <p>
+        The commercial terms of plans and boosts are set out in our
+        <a href="https://api.reelbharat.com/pages/terms">Terms &amp; Conditions</a>.
+      </p>
+    </div>
+  </details>
+
+  <!-- ================= PAYMENTS ================= -->
+  <h2 id="payments"><span class="num">11.</span> Payments, failed payments and refunds</h2>
+
+  <details class="faq" id="faq-payment-methods">
+    <summary>How are payments processed?</summary>
+    <div class="faq-body">
+      <p>
+        <strong>On iPhone and iPad</strong>, subscriptions and boosts are bought only through
+        <strong>Apple In-App Purchase</strong> and are billed by Apple. You confirm the purchase on
+        Apple&rsquo;s own payment sheet, and Apple charges the payment method in your Apple Account.
+      </p>
+      <p>
+        <strong>On Android</strong>, payments are processed by <strong>Razorpay</strong>, a licensed
+        Indian payment gateway, inside Razorpay&rsquo;s own secure checkout.
+      </p>
+      <p>
+        <strong>ReelBharat never sees or stores your card number, CVV, UPI PIN or bank
+        credentials.</strong> We only receive confirmation that a payment succeeded, so we can
+        activate your plan.
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-payment-failed">
+    <summary>My payment failed, or money was debited but the plan is not active</summary>
+    <div class="faq-body">
+      <p><strong>First, do not pay twice.</strong> Then:</p>
+      <ol class="steps">
+        <li>Close and reopen the app, and check
+            <span class="path">Profile &rarr; Subscription Plans</span>. Activation can lag by a few
+            minutes.</li>
+        <li><strong>On iPhone and iPad</strong>, a purchase Apple has charged is applied to your
+            account automatically when you next open the app while signed in. You can also tap
+            <strong>Restore Purchases</strong> on the Subscription Plans screen.</li>
+        <li><strong>On Android</strong>, if the payment genuinely failed, banks normally
+            auto-reverse the amount within <strong>3&ndash;7 working days</strong> without anyone
+            doing anything.</li>
+        <li>If money left your account and the plan is still not active after that,
+            <strong>contact us</strong>.</li>
+      </ol>
+      <p>Email reelbharatapp@gmail.com with all of the following:</p>
+      <ul>
+        <li>the <strong>registered phone number</strong> on your ReelBharat account;</li>
+        <li>on iPhone and iPad, the <strong>Order ID</strong> from the receipt Apple emailed
+            you;</li>
+        <li>on Android, the <strong>Razorpay Payment ID</strong> and <strong>Order ID</strong> if
+            you have them, or the bank reference number;</li>
+        <li>the exact <strong>amount</strong> and the <strong>date and time</strong> of the
+            payment;</li>
+        <li>which <strong>plan or boost</strong> you were buying;</li>
+        <li>a <strong>screenshot</strong> of the receipt or debit entry, and of any error message.</li>
+      </ul>
+      <p>
+        With those details we can trace the transaction and activate your plan. Refunds for
+        purchases made on iPhone or iPad are handled by Apple &mdash; see the next question.
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-refunds">
+    <summary>Refunds and cancellation</summary>
+    <div class="faq-body">
+      <ul>
+        <li>You can stop using a plan whenever you like &mdash; plans and boosts are one-time
+            purchases, so nothing is charged again on its own.</li>
+        <li><strong>Purchases made on iPhone or iPad are billed by Apple, and refunds for them are
+            handled by Apple.</strong> Request one at
+            <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>. We cannot
+            refund an Apple purchase ourselves, but we are glad to help you with the details.</li>
+        <li>For purchases made on Android, refunds are considered where you were charged twice for
+            the same purchase, where money was taken but the plan or boost was never activated, or
+            where a payment was clearly made in error.</li>
+        <li>A plan or boost that has been delivered and used is generally not refundable, and unused
+            reels in a period do not carry forward unless the plan says so.</li>
+        <li>Approved refunds for Android purchases are returned to the original payment method
+            through the gateway, and the time to appear depends on your bank.</li>
+      </ul>
+      <p>
+        To request a refund for an Android purchase, email reelbharatapp@gmail.com with the payment
+        evidence listed above. The full refund and cancellation terms are in our
+        <a href="https://api.reelbharat.com/pages/terms">Terms &amp; Conditions</a>.
+      </p>
+    </div>
+  </details>
+
+  <!-- ================= REPORTING ================= -->
+  <h2 id="reporting"><span class="num">12.</span> Reporting a reel and staying safe</h2>
+
+  <div class="warn">
+    <p>
+      ReelBharat does not tolerate obscene, abusive, fraudulent, illegal or infringing content, or
+      the sale of prohibited items. Anything reported is reviewed, and accounts that break the rules
+      are removed.
+    </p>
+  </div>
+
+  <details class="faq" id="faq-report-reel">
+    <summary>How do I report a reel?</summary>
+    <div class="faq-body">
+      <ol class="steps">
+        <li>On the reel in the feed, open the options menu and tap <strong>Report reel</strong>.</li>
+        <li>Choose a reason: <strong>Inappropriate content</strong>, <strong>Spam</strong>,
+            <strong>Fraud / Scam</strong>, <strong>Harassment</strong>,
+            <strong>Copyright</strong> or <strong>Other</strong>.</li>
+        <li>Add a short description &mdash; this is required, and the detail genuinely helps our
+            reviewers.</li>
+        <li>Submit. You will see a confirmation once the report is received.</li>
+      </ol>
+      <p>
+        <strong>What happens next:</strong> our moderation team reviews the report against our
+        <a href="https://api.reelbharat.com/pages/terms">Terms &amp; Conditions</a> and takes
+        action &mdash; which can include removing the reel, restricting or removing the account
+        behind it, and reporting the matter to the authorities where the law requires it. We do not
+        disclose the outcome of a report about another user&rsquo;s account, for privacy reasons.
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-report-user">
+    <summary>How do I report or block a person, or stop someone contacting me?</summary>
+    <div class="faq-body">
+      <p>
+        <strong>From a chat:</strong> open the conversation, tap the
+        <span class="path">&#8942;</span> menu at the top right, then
+        <span class="path">Report user</span>. Choose a reason, add any details and send &mdash; the
+        report goes straight to our moderation team.
+      </p>
+      <p>
+        You can also <strong>report one of their reels</strong> using the steps above &mdash; the
+        report is tied to the account that posted it. If you want to send us more, email
+        reelbharatapp@gmail.com with:
+      </p>
+      <ul>
+        <li>your registered phone number;</li>
+        <li>what the other person did;</li>
+        <li>screenshots of the chat or the reel;</li>
+        <li>anything identifying the listing, such as its title.</li>
+      </ul>
+      <p>
+        Our team can restrict or remove that account. Please also stop replying, and never send money
+        or documents to someone you have reported.
+      </p>
+      <h4>Block them so they cannot reach you</h4>
+      <p>
+        Blocking is immediate and you can do it yourself, in either of two places:
+      </p>
+      <ul>
+        <li>
+          <strong>From a reel:</strong> tap <span class="path">Report</span> on the reel, then
+          <span class="path">Block this user</span> at the top of the sheet.
+        </li>
+        <li>
+          <strong>From a chat:</strong> open the conversation, tap the
+          <span class="path">&#8942;</span> menu at the top right, then
+          <span class="path">Block user</span>.
+        </li>
+      </ul>
+      <p>
+        Once blocked, that account&rsquo;s reels disappear from your feed and your search results,
+        and your conversation with them is removed from your inbox.
+      </p>
+      <div class="note">
+        <p>
+          To see who you have blocked, or to unblock someone, go to
+          <span class="path">Profile &rarr; Settings &rarr; Blocked Accounts</span>. Blocking hides
+          that account from you; it is separate from reporting, so please still report anything
+          that breaks our rules, so our team can act on the account for everyone.
+        </p>
+      </div>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-copyright">
+    <summary>Someone is using my video, photos or brand</summary>
+    <div class="faq-body">
+      <p>
+        Report the reel with the reason <strong>Copyright</strong> and describe the infringement.
+        Then email reelbharatapp@gmail.com with proof that you own the work or the
+        mark, a link to or description of the infringing reel, and your contact details, so we can
+        process it as a formal takedown notice.
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-meeting-safely">
+    <summary>Meeting a buyer or seller safely</summary>
+    <div class="faq-body">
+      <ul>
+        <li><strong>Meet in a public place</strong> in daylight &mdash; a busy market, a mall, or
+            outside a bank. Avoid homes, empty streets and after-dark meetings.</li>
+        <li><strong>Take someone with you</strong>, and tell a family member or friend where you are
+            going and who you are meeting.</li>
+        <li><strong>Inspect before you pay.</strong> Switch the device on, check the item works, and
+            for vehicles or property check the papers and ownership before any money changes
+            hands.</li>
+        <li><strong>Pay only on delivery, in person.</strong> Advance payments, &ldquo;booking
+            amounts&rdquo; and &ldquo;refundable deposits&rdquo; to a stranger are the most common
+            scam on any classifieds platform.</li>
+        <li><strong>Verify the money actually arrived</strong> in your own bank or UPI app before
+            handing over goods. A screenshot of a payment is not proof of payment.</li>
+        <li><strong>Be wary of prices that are far too good.</strong> They almost always are.</li>
+        <li>ReelBharat is a listings platform. We are not a party to any deal between users, we do
+            not hold your money in escrow and we do not verify items ourselves &mdash; so please do
+            your own checks.</li>
+      </ul>
+      <p>
+        If you have lost money to a fraud, report it to your bank immediately, file a complaint on
+        the national cyber crime portal at
+        <a href="https://cybercrime.gov.in">cybercrime.gov.in</a> or by calling 1930, and send us the
+        details so we can remove the account.
+      </p>
+    </div>
+  </details>
+
+  <!-- ================= UPDATING ================= -->
+  <h2 id="updating"><span class="num">13.</span> Updating the app</h2>
+
+  <details class="faq" id="faq-update">
+    <summary>How do I update ReelBharat?</summary>
+    <div class="faq-body">
+      <ul>
+        <li><strong>Android:</strong> open the Google Play Store, search for ReelBharat and tap
+            <strong>Update</strong>. The app also prompts you inside the app when a newer version is
+            available on Play &mdash; accepting that prompt is the quickest way.</li>
+        <li><strong>iPhone / iPad:</strong> open the App Store, tap your profile picture and pull
+            down to refresh the update list, then tap <strong>Update</strong> next to ReelBharat.</li>
+        <li>Turn on automatic updates so you always have the latest fixes.</li>
+      </ul>
+      <p>
+        Many problems &mdash; playback glitches, upload failures, layout issues &mdash; are already
+        fixed in a newer build, so please update before contacting us.
+      </p>
+    </div>
+  </details>
+
+  <!-- ================= DELETE ACCOUNT ================= -->
+  <h2 id="delete-account"><span class="num">14.</span> Deleting your account</h2>
+
+  <details class="faq" id="faq-delete">
+    <summary>How do I delete my ReelBharat account?</summary>
+    <div class="faq-body">
+      <p>You can delete your account yourself, from inside the app, at any time:</p>
+      <ol class="steps">
+        <li>Open <span class="path">Profile &rarr; Settings</span>.</li>
+        <li>Scroll to <strong>Delete Account</strong> and tap it.</li>
+        <li>Confirm in the dialog by tapping <strong>Delete</strong>.</li>
+      </ol>
+      <div class="warn">
+        <p>
+          <strong>This is permanent and cannot be undone.</strong> Deleting your account removes your
+          profile and profile photo, your listings and the reels you published, your saved listings,
+          your category preferences and your access to your chat history. You are signed out
+          immediately.
+        </p>
+      </div>
+      <p>
+        A copy of a message you sent may remain visible to the other person in their own chat, and we
+        may keep a limited record where the law requires it &mdash; for example transaction and tax
+        records for a payment you made, or material we must preserve for a legal or fraud
+        investigation. Section&nbsp;<a href="https://api.reelbharat.com/pages/privacy-policy">14 of
+        the Privacy Policy</a> sets out exactly how long we keep what.
+      </p>
+      <p>
+        If the Delete Account step fails, or you cannot sign in to reach it, email
+        reelbharatapp@gmail.com from the email address on your account and include
+        your registered phone number, and we will delete it for you.
+      </p>
+    </div>
+  </details>
+
+  <!-- ================= PRIVACY REQUESTS ================= -->
+  <h2 id="privacy-requests"><span class="num">15.</span> Your data and privacy requests</h2>
+
+  <details class="faq" id="faq-data-request">
+    <summary>How do I get a copy of my data, or correct it?</summary>
+    <div class="faq-body">
+      <p>
+        You can correct most things yourself from
+        <span class="path">Profile &rarr; Edit Profile</span> and
+        <span class="path">Profile &rarr; My Listings</span>.
+      </p>
+      <p>
+        For a copy of the personal data we hold about you, or to have something corrected or erased,
+        email reelbharatapp@gmail.com with the subject
+        <strong>&ldquo;Data request&rdquo;</strong>, from the email address on your account, and
+        include your registered phone number so we can verify it is really you. We will not act on a
+        request we cannot verify, because that would itself be a privacy risk.
+      </p>
+      <p>
+        Full details of what we collect, why, who we share it with and how long we keep it are in our
+        <a href="https://api.reelbharat.com/pages/privacy-policy">Privacy Policy</a>.
+      </p>
+    </div>
+  </details>
+
+  <details class="faq" id="faq-ads-tracking">
+    <summary>Do you track me or show me ads from other companies?</summary>
+    <div class="faq-body">
+      <p>
+        <strong>No.</strong> ReelBharat contains no advertising SDK, no analytics or attribution SDK
+        and no third-party ad network. We do not track you across other companies&rsquo; apps or
+        websites, and we do not sell your personal data. The only reels you see are listings posted
+        by ReelBharat users.
+      </p>
+    </div>
+  </details>
+
+  <!-- ================= TROUBLESHOOTING ================= -->
+  <h2 id="troubleshooting"><span class="num">16.</span> Known issues and troubleshooting</h2>
+
+  <h3 id="ts-not-loading">The app will not load, or the feed is empty</h3>
+  <ul>
+    <li>Check your internet connection &mdash; switch between Wi-Fi and mobile data and see if that
+        helps. The app tells you when it cannot reach the network.</li>
+    <li>Pull down on the feed to refresh it.</li>
+    <li>Fully close the app (swipe it away from the recent-apps list) and reopen it.</li>
+    <li>Update to the latest version (section&nbsp;<a href="#updating">13</a>), then restart the
+        phone.</li>
+    <li>If you are on an office, campus or hotel network, a firewall or VPN may be blocking us. Try
+        mobile data instead.</li>
+  </ul>
+
+  <h3 id="ts-playback">Videos stutter, stay black, or will not play</h3>
+  <ul>
+    <li>Reels stream over the network, so buffering usually means a weak connection. Move to better
+        coverage or Wi-Fi.</li>
+    <li>Turn off any data saver or low-power mode, which can throttle video.</li>
+    <li>Free up storage &mdash; a nearly full phone cannot buffer video properly.</li>
+    <li>Close other heavy apps and restart ReelBharat.</li>
+    <li>No sound? Check the phone is not on silent and the volume is up; the reel&rsquo;s own audio
+        may also be muted by the tap-to-mute control.</li>
+  </ul>
+
+  <h3 id="ts-push">Push notifications are not arriving</h3>
+  <ul>
+    <li>Allow notifications for ReelBharat in your phone&rsquo;s Settings &mdash; the exact path is
+        in section&nbsp;<a href="#notifications">9</a>.</li>
+    <li>On Android, also allow unrestricted background battery use, and exclude ReelBharat from any
+        &ldquo;app hibernation&rdquo; or auto-start manager.</li>
+    <li>Check Focus / Do Not Disturb is not silencing them.</li>
+    <li>Sign out and back in so the device re-registers for push.</li>
+  </ul>
+
+  <h3 id="ts-storage">Saving to the gallery fails on older Android</h3>
+  <ul>
+    <li>On <strong>Android&nbsp;10 and older</strong>, saving a reel needs the storage permission.
+        Go to Settings &rarr; Apps &rarr; ReelBharat &rarr; Permissions &rarr; Storage and allow
+        it, then try the download again.</li>
+    <li>On <strong>Android&nbsp;11 and newer</strong> no storage permission is needed &mdash; if a
+        save fails there, it is almost always free space. Clear some and retry.</li>
+    <li>On iPhone, allow ReelBharat to add to your photo library when prompted (Settings &rarr;
+        Privacy &amp; Security &rarr; Photos &rarr; ReelBharat).</li>
+  </ul>
+
+  <h3 id="ts-still-stuck">Still stuck?</h3>
+  <p>
+    Write to reelbharatapp@gmail.com or use
+    <span class="path">Profile &rarr; Help &amp; Support</span>. Include your registered phone
+    number, device model, OS version, app version, and a screenshot or screen recording. That single
+    message usually saves several days of back-and-forth.
+  </p>
+
+  <!-- ================= GRIEVANCE ================= -->
+  <h2 id="grievance"><span class="num">17.</span> Grievance redressal and escalation</h2>
+
+  <p>
+    If your issue has not been resolved to your satisfaction, you can escalate it. We follow a simple
+    three-step path:
+  </p>
+
+  <ol class="steps">
+    <li>
+      <strong>Step 1 &mdash; Support.</strong> Email reelbharatapp@gmail.com, call
+      +91 90160 60691, or use
+      <span class="path">Profile &rarr; Help &amp; Support</span> in the app. We aim to reply
+      <span class="edit">within 1&ndash;2 business days</span>.
+    </li>
+    <li>
+      <strong>Step 2 &mdash; Escalate to the Grievance Officer.</strong> If you are not satisfied, or
+      you have had no reply, write again with <strong>&ldquo;Escalation&rdquo;</strong> in the
+      subject line and ask for it to be sent to the Grievance Officer. Include your original ticket
+      or the date of your first message.
+    </li>
+    <li>
+      <strong>Step 3 &mdash; Formal complaint.</strong> Address it to the Grievance Officer at the
+      details below.
+    </li>
+  </ol>
+
+  <div class="contact-card">
+    <h3 id="grievance-officer">Grievance Officer</h3>
+    <dl class="contact">
+      <dt>Name</dt>
+      <dd><span class="tok">reelbharatapp@gmail.com</span></dd>
+
+      <dt>Entity</dt>
+      <dd>RP Solution LLP</dd>
+
+      <dt>Address</dt>
+      <dd>Ahmedabad, Gujarat, India</dd>
+
+      <dt>Email</dt>
+      <dd><a href="mailto:reelbharatapp@gmail.com">reelbharatapp@gmail.com</a></dd>
+
+      <dt>Phone</dt>
+      <dd><a href="tel:+919016060691">+91 90160 60691</a></dd>
+    </dl>
+  </div>
+
+  <p>
+    We acknowledge grievances within <strong>24 hours</strong> of receipt and aim to resolve them
+    within <strong>15 days</strong>, as required under the Information Technology (Intermediary
+    Guidelines and Digital Media Ethics Code) Rules, 2021. Complaints about obscene or impersonating
+    content of an individual are actioned on a priority basis.
+  </p>
+
+  <p>
+    Privacy grievances under the Digital Personal Data Protection Act, 2023 also go to the Grievance
+    Officer above &mdash; see the
+    <a href="https://api.reelbharat.com/pages/privacy-policy">Privacy Policy</a> for your rights as
+    a Data Principal. Disputes are subject to the courts at
+    Ahmedabad, as set out in our
+    <a href="https://api.reelbharat.com/pages/terms">Terms &amp; Conditions</a>.
+  </p>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>ReelBharat</strong> &mdash; India&rsquo;s Own Reel Market. Made in India.</p>
+    <p>Help &amp; Support last updated: 1 August 2026</p>
+    <ul>
+      <li><a href="https://api.reelbharat.com/pages/support">Help &amp; Support</a></li>
+      <li><a href="https://api.reelbharat.com/pages/privacy-policy">Privacy Policy</a></li>
+      <li><a href="https://api.reelbharat.com/pages/terms">Terms &amp; Conditions</a></li>
+    </ul>
+    <p>&copy; RP Solution LLP. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

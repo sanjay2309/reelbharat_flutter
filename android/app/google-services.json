@@ -1,0 +1,94 @@
+{
+  "project_info": {
+    "project_number": "397969769986",
+    "project_id": "reel-bharat-407fb",
+    "storage_bucket": "reel-bharat-407fb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:397969769986:android:96f1b82cb4a9910de3891b",
+        "android_client_info": {
+          "package_name": "com.reelbharat.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "397969769986-4ft7j49r9qqbrd15kdh0hauv2daknu29.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.reelbharat.app",
+            "certificate_hash": "db33ea3904e1e032d95a8b45e28ad08e5252cb56"
+          }
+        },
+        {
+          "client_id": "397969769986-5h4kgcojrk61dvbath2fvlob3nrvoin2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.reelbharat.app",
+            "certificate_hash": "9b655aab7c0f296185e2b98115320a1fd17f2749"
+          }
+        },
+        {
+          "client_id": "397969769986-fe3ellv1ij80r9olqvhq9mvjgv112jdg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.reelbharat.app",
+            "certificate_hash": "5e41ec37a0e2a280ce1e7f0c5358089da90ab40d"
+          }
+        },
+        {
+          "client_id": "397969769986-g53tib7b4hi5pc8dheflb17lq8p9m1u7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.reelbharat.app",
+            "certificate_hash": "e504e1dae40f32eede3b0ea9c61b46194b4bcc9f"
+          }
+        },
+        {
+          "client_id": "397969769986-mjcv1blbieudqs3hqbbof8rbs6b4gp9t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.reelbharat.app",
+            "certificate_hash": "ca1d89ccea430579e4398d758438995f4142dc32"
+          }
+        },
+        {
+          "client_id": "397969769986-osf56lng6f5t2djdcr98m7f8plmem26f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.reelbharat.app",
+            "certificate_hash": "f9c9e391de3c40e291b88b9b8d99e499d23bd238"
+          }
+        },
+        {
+          "client_id": "397969769986-u0gd9jbdq4e92tlqsrnssf94rba9l2kf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhUEaWegvqIi3VBV0lge0MGljIbO7VWCI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "397969769986-u0gd9jbdq4e92tlqsrnssf94rba9l2kf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "397969769986-nbi05jl0rasj5k6tdtlrtornukiln6on.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.reelbharat.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

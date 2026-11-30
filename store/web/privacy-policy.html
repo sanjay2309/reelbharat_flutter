@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — ReelBharat</title>
+<meta name="description" content="How ReelBharat (com.reelbharat.app) collects, uses, shares, retains and protects your personal data — written for India's DPDP Act 2023, the SPDI Rules, GDPR/UK GDPR, Apple App Store and Google Play requirements.">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root{
+    --bg:#F5F6F8;
+    --card:#FFFFFF;
+    --fg:#161A24;
+    --muted-fg:#5A6270;
+    --border:#DDE1E8;
+    --soft:#E8EAEF;
+    --brand:#E85D2C;
+    --brand-strong:#C24418;
+    --link:#C24418;
+    --band:#E85D2C;
+    --band-fg:#FFFFFF;
+    --note-bg:#FDF1EB;
+    --note-border:#F0BFA5;
+    --warn-bg:#FEF3F2;
+    --warn-border:#F3B9B4;
+    --code-bg:#EDEFF3;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#101319;
+      --card:#171B23;
+      --fg:#ECEEF3;
+      --muted-fg:#A6AEBD;
+      --border:#2C3240;
+      --soft:#232936;
+      --brand:#FF7A4D;
+      --brand-strong:#FF9068;
+      --link:#FF9068;
+      --band:#B8461F;
+      --band-fg:#FFFFFF;
+      --note-bg:#241A15;
+      --note-border:#5A3524;
+      --warn-bg:#2A1918;
+      --warn-border:#5E2E2B;
+      --code-bg:#212734;
+    }
+  }
+
+  *{box-sizing:border-box;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    margin:0;
+    background-color:var(--bg);
+    color:var(--fg);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;
+    font-size:17px;
+    line-height:1.7;
+    overflow-wrap:break-word;
+    word-wrap:break-word;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{
+    max-width:760px;
+    margin:0 auto;
+    padding:0 20px;
+  }
+  .band{
+    background-color:var(--band);
+    height:6px;
+    width:100%;
+  }
+
+  header.site-header{
+    background-color:var(--card);
+    border-bottom:1px solid var(--border);
+    padding:26px 0 24px;
+  }
+  .brand{
+    margin:0 0 10px;
+    font-size:14px;
+    font-weight:700;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--brand);
+  }
+  h1{
+    margin:0 0 12px;
+    font-size:30px;
+    line-height:1.25;
+    letter-spacing:-.01em;
+    font-weight:700;
+  }
+  .meta{
+    margin:0;
+    color:var(--muted-fg);
+    font-size:15px;
+    line-height:1.6;
+  }
+  .meta strong{color:var(--fg);font-weight:600;}
+
+  main{padding:8px 0 4px;}
+
+  nav.toc{
+    background-color:var(--card);
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:18px 20px 20px;
+    margin:26px 0 34px;
+  }
+  nav.toc h2{
+    margin:0 0 10px;
+    padding:0;
+    border:0;
+    font-size:14px;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--muted-fg);
+    font-weight:700;
+  }
+  nav.toc ol{
+    margin:0;
+    padding-left:1.3em;
+    font-size:16px;
+    line-height:1.65;
+  }
+  nav.toc li{margin:3px 0;}
+
+  h2{
+    margin:42px 0 12px;
+    padding-top:16px;
+    border-top:1px solid var(--border);
+    font-size:22px;
+    line-height:1.3;
+    font-weight:700;
+    letter-spacing:-.005em;
+    scroll-margin-top:16px;
+  }
+  h2 .num{color:var(--brand);}
+  h3{
+    margin:26px 0 8px;
+    font-size:17px;
+    font-weight:700;
+    line-height:1.4;
+    scroll-margin-top:16px;
+  }
+  p{margin:0 0 16px;}
+  ul,ol{margin:0 0 16px;padding-left:1.35em;}
+  li{margin:0 0 9px;}
+  li>ul,li>ol{margin-top:9px;}
+  strong{font-weight:650;}
+
+  a{color:var(--link);text-decoration:underline;text-underline-offset:2px;}
+  a:hover{color:var(--brand);}
+  a:focus-visible{
+    outline:2px solid var(--brand);
+    outline-offset:2px;
+    border-radius:3px;
+    text-decoration:none;
+  }
+
+  .note,.warn{
+    border-radius:12px;
+    padding:16px 18px;
+    margin:0 0 20px;
+    font-size:16px;
+  }
+  .note{background-color:var(--note-bg);border:1px solid var(--note-border);}
+  .warn{background-color:var(--warn-bg);border:1px solid var(--warn-border);}
+  .note p:last-child,.warn p:last-child,.note ul:last-child,.warn ul:last-child{margin-bottom:0;}
+
+  .tok{
+    display:inline-block;
+    background-color:var(--code-bg);
+    border:1px solid var(--border);
+    border-radius:5px;
+    padding:0 5px;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
+    font-size:.88em;
+    line-height:1.5;
+    white-space:nowrap;
+  }
+
+  .path{
+    font-weight:650;
+    background-color:var(--soft);
+    border-radius:5px;
+    padding:1px 6px;
+  }
+
+  .contact-block{
+    background-color:var(--card);
+    border:1px solid var(--border);
+    border-left:4px solid var(--brand);
+    border-radius:12px;
+    padding:18px 20px;
+    margin:0 0 20px;
+  }
+  .contact-block p{margin:0 0 8px;}
+  .contact-block p:last-child{margin-bottom:0;}
+
+  .party{margin-bottom:16px;}
+  .party .who{display:block;font-weight:700;}
+
+  footer.site-footer{
+    margin-top:48px;
+    border-top:1px solid var(--border);
+    background-color:var(--card);
+    padding:26px 0 40px;
+    color:var(--muted-fg);
+    font-size:15px;
+  }
+  footer.site-footer p{margin:0 0 10px;}
+  footer.site-footer ul{
+    list-style:none;
+    padding:0;
+    margin:0 0 14px;
+  }
+  footer.site-footer li{margin:0 0 7px;}
+
+  @media (max-width:480px){
+    body{font-size:16px;}
+    h1{font-size:26px;}
+    h2{font-size:20px;}
+    .wrap{padding:0 16px;}
+  }
+</style>
+</head>
+<body>
+
+<div class="band" role="presentation"></div>
+
+<header class="site-header">
+  <div class="wrap">
+    <p class="brand">ReelBharat &middot; India&rsquo;s Own Reel Market</p>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>Last updated:</strong> 1 August 2026<br>
+      Applies to the ReelBharat mobile application (Android package and iOS bundle identifier
+      <span class="tok">com.reelbharat.app</span>) and to the ReelBharat services reachable at
+      <span class="tok">api.reelbharat.com</span>.
+    </p>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <nav class="toc" aria-label="On this page">
+    <h2 id="on-this-page">On this page</h2>
+    <ol>
+      <li><a href="#who-we-are">Who we are and what this policy covers</a></li>
+      <li><a href="#summary">Summary in plain language</a></li>
+      <li><a href="#data-we-collect">The personal data we collect</a></li>
+      <li><a href="#how-we-collect">How we collect your data</a></li>
+      <li><a href="#purposes">Why we use your data and our legal basis</a></li>
+      <li><a href="#device-access">Camera, microphone and photo library</a></li>
+      <li><a href="#public-content">What is public on ReelBharat</a></li>
+      <li><a href="#chat">Chat messages between buyers and sellers</a></li>
+      <li><a href="#ai-features">AI script generation and AI voiceover</a></li>
+      <li><a href="#payments">Payments, subscriptions and boosts</a></li>
+      <li><a href="#no-tracking">No advertising, no cross-app tracking, no sale of data</a></li>
+      <li><a href="#third-parties">Service providers we share data with</a></li>
+      <li><a href="#transfers">International transfers</a></li>
+      <li><a href="#retention">How long we keep your data</a></li>
+      <li><a href="#security">How we protect your data</a></li>
+      <li><a href="#account-deletion">Deleting your account and your data</a></li>
+      <li><a href="#your-rights">Your rights as a Data Principal</a></li>
+      <li><a href="#grievance">Grievance redressal</a></li>
+      <li><a href="#children">Children and the 18+ requirement</a></li>
+      <li><a href="#storage">Cookies, local storage and on-device data</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">How to contact us</a></li>
+    </ol>
+  </nav>
+
+  <!-- 1 -->
+  <h2 id="who-we-are"><span class="num">1.</span> Who we are and what this policy covers</h2>
+
+  <p>
+    ReelBharat is a video-first classifieds marketplace for India. Sellers create short vertical
+    video advertisements (&ldquo;reels&rdquo;) for their products and services, and buyers browse a vertical
+    reel feed, search and filter by category, save listings, and chat directly with sellers inside
+    the app.
+  </p>
+
+  <p>
+    The ReelBharat app and service are operated by RP Solution LLP,
+    registered at Ahmedabad, Gujarat, India (&ldquo;<strong>ReelBharat</strong>&rdquo;,
+    &ldquo;<strong>we</strong>&rdquo;, &ldquo;<strong>us</strong>&rdquo;, &ldquo;<strong>our</strong>&rdquo;).
+  </p>
+
+  <p>
+    Under India&rsquo;s <strong>Digital Personal Data Protection Act, 2023 (&ldquo;DPDP Act&rdquo;)</strong> we are
+    the <strong>Data Fiduciary</strong> for the personal data described in this policy, and you are the
+    <strong>Data Principal</strong>. Where the EU General Data Protection Regulation or the UK GDPR
+    applies to you, we act as the <strong>data controller</strong> for that same data. This policy is also
+    published to meet the requirements of Rule 4 of the Information Technology (Reasonable Security
+    Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011
+    (the &ldquo;<strong>SPDI Rules</strong>&rdquo;) under the Information Technology Act, 2000.
+  </p>
+
+  <p>This policy applies to:</p>
+  <ul>
+    <li>the ReelBharat mobile app on Android (distributed through Google Play) and on iOS (distributed through the Apple App Store);</li>
+    <li>our backend API and media servers at <span class="tok">api.reelbharat.com</span>, including the real-time chat service; and</li>
+    <li>the Help &amp; Support form inside the app.</li>
+  </ul>
+
+  <p>
+    It does not apply to any third-party website, payment page, or service you reach from a link,
+    a listing, or a chat message. Those services have their own privacy policies.
+    Section&nbsp;<a href="#third-parties">12</a> names every third party we rely on.
+  </p>
+
+  <p>
+    This policy should be read together with our
+    <a href="https://api.reelbharat.com/pages/terms">Terms &amp; Conditions</a>.
+  </p>
+
+  <!-- 2 -->
+  <h2 id="summary"><span class="num">2.</span> Summary in plain language</h2>
+
+  <p>This summary is for convenience only. The numbered sections below are the operative policy.</p>
+
+  <ul>
+    <li>We collect what you type or upload: your name, phone number, user type, your State and Area, your listings, your videos, your chat messages, and your support messages.</li>
+    <li><strong>We never ask for your device&rsquo;s GPS or precise location.</strong> Your State and Area are text you choose yourself from a suggestion list.</li>
+    <li><strong>There is no analytics SDK, no crash-reporting SDK, no advertising SDK and no attribution or tracking SDK in this app.</strong> We do not track you across other companies&rsquo; apps or websites, and we do not show you third-party ads.</li>
+    <li><strong>We do not sell your personal data</strong> and we do not share it with data brokers.</li>
+    <li>The camera, microphone and photo library are used on your device to record or pick a video. That video is uploaded to us only when you publish a reel.</li>
+    <li>Anything you publish &mdash; your reel video, its audio, your listing text and price &mdash; is public.</li>
+    <li>On iPhone and iPad, plans and boosts are bought only through Apple In-App Purchase and billed by Apple. On Android, payments are processed by Razorpay. Either way, your card and bank details never reach ReelBharat.</li>
+    <li>You can delete your account yourself from <span class="path">Settings &rarr; Delete Account</span> inside the app.</li>
+  </ul>
+
+  <!-- 3 -->
+  <h2 id="data-we-collect"><span class="num">3.</span> The personal data we collect</h2>
+
+  <p>
+    We collect only the categories listed below. If a category is not listed here, the app does not
+    collect it.
+  </p>
+
+  <h3 id="data-identity">3.1 Identity data</h3>
+  <ul>
+    <li>Your <strong>user type</strong> &mdash; Individual or Business.</li>
+    <li>Your <strong>full name</strong>.</li>
+    <li>Your <strong>business name</strong>, if you register as a Business.</li>
+    <li>Your <strong>profile photo</strong>, if you choose to add or change one.</li>
+    <li>Your <strong>category preferences</strong> and app language selection.</li>
+  </ul>
+
+  <h3 id="data-contact">3.2 Contact data</h3>
+  <ul>
+    <li>Your <strong>mobile phone number</strong>. This is required to register and is verified by a one-time password (OTP).</li>
+    <li>Your <strong>email address</strong>, where you provide it on your profile or in the Help &amp; Support form.</li>
+  </ul>
+
+  <h3 id="data-credentials">3.3 Credentials</h3>
+  <ul>
+    <li>The <strong>password</strong> you set at registration, and any password you set when you use forgot-password, reset-password or change-password. Your password is stored on our servers in hashed form, never as readable text. Under the SPDI Rules a password is <em>sensitive personal data or information</em> and we treat it accordingly.</li>
+    <li>The <strong>session token</strong> issued to your app after a successful login, which keeps you signed in.</li>
+  </ul>
+
+  <h3 id="data-location">3.4 Coarse, user-entered location</h3>
+  <ul>
+    <li>Your <strong>State</strong> and your <strong>Area</strong>, chosen at registration and editable from your profile.</li>
+    <li>These are <strong>text values you select yourself</strong> from an address-suggestion list powered by the Google Places and Google Geocoding APIs. The text you type, and the city and state you pick, are sent to our servers, which forward them to Google to fetch the suggestions. They are used to show you relevant listings and to tell buyers roughly where a listing is.</li>
+  </ul>
+  <div class="note">
+    <p>
+      <strong>The app never requests device location permission.</strong> It does not read GPS, Wi-Fi
+      positioning, Bluetooth beacons or cell-tower location, and it holds no permission that would let
+      it do so. If you type an Area that is not where you are, that is the Area we hold.
+    </p>
+  </div>
+
+  <h3 id="data-content">3.5 User content</h3>
+  <ul>
+    <li><strong>Videos</strong> you record in the app or pick from your photo library and then publish as a reel, including any exported version with a watermark, subtitles or a merged voiceover track.</li>
+    <li><strong>Images</strong> you upload for a listing or as a profile photo.</li>
+    <li><strong>Listing details</strong> &mdash; title, description, price, category and category-specific fields.</li>
+    <li><strong>AI-generated scripts and voiceovers</strong> created for your reel, and the text you supplied to generate them (see section&nbsp;<a href="#ai-features">9</a>).</li>
+    <li><strong>Chat messages</strong> you send to, or receive from, another user.</li>
+    <li><strong>Support messages</strong> you submit through Help &amp; Support (name, email, subject, message).</li>
+    <li><strong>Reports</strong> you submit about a reel &mdash; the reel identifier, the reason you pick (Inappropriate content, Spam, Fraud&nbsp;/&nbsp;Scam, Harassment, Copyright, or Other) and your description.</li>
+    <li><strong>Saved listings</strong> and your own listings.</li>
+  </ul>
+
+  <h3 id="data-identifiers">3.6 Identifiers</h3>
+  <ul>
+    <li>Your <strong>ReelBharat user ID</strong>, generated by our server.</li>
+    <li>Your <strong>Firebase Cloud Messaging (FCM) push token</strong>, which is the address your device is reachable at for push notifications. It is sent to our server when you register or log in, and it changes over time.</li>
+    <li>Your <strong>authentication token</strong>, held on your device and sent with each API request to prove you are signed in.</li>
+  </ul>
+
+  <h3 id="data-purchases">3.7 Purchase records</h3>
+  <ul>
+    <li>Which <strong>subscription plan</strong> or <strong>reel boost plan</strong> you bought, its price and currency, its duration or validity, the transaction identifiers returned by Apple (purchases on iPhone and iPad) or the order and payment identifiers returned by Razorpay (purchases on Android), and whether the payment succeeded or failed.</li>
+    <li>
+      <strong>We never receive, see or store your card number, CVV, card expiry, UPI PIN, bank credentials or
+      one-time payment passwords.</strong> On iPhone and iPad, payment is handled entirely by Apple; on Android,
+      those details are entered inside Razorpay&rsquo;s own checkout interface.
+      See section&nbsp;<a href="#payments">10</a>.
+    </li>
+  </ul>
+
+  <h3 id="data-technical">3.8 Device and technical data</h3>
+  <ul>
+    <li>Basic technical information that any internet service necessarily receives when your app calls our API: your <strong>IP address</strong>, the request time, the API path called, and the app version and platform your request came from. We use this for security, abuse prevention, debugging and server operation.</li>
+    <li>Your device&rsquo;s <strong>network connectivity state</strong> (online or offline). This is read on the device so the app can show an offline notice; it is not transmitted to us as a separate record.</li>
+    <li>On Android, whether an app update is available, so the app can prompt you to update.</li>
+  </ul>
+
+  <div class="note">
+    <p>
+      <strong>We do not collect:</strong> device GPS or precise location; your contacts or address book;
+      your calendar; your health, fitness or financial account data; your biometric data (no face or
+      fingerprint recognition of any kind); your browsing history in other apps; your advertising
+      identifier (IDFA / GAID); or SMS message content. The app contains no analytics SDK and no
+      crash-reporting SDK, so we do not receive product-analytics events or automatic crash reports.
+    </p>
+  </div>
+
+  <!-- 4 -->
+  <h2 id="how-we-collect"><span class="num">4.</span> How we collect your data</h2>
+
+  <ul>
+    <li><strong>Directly from you</strong> &mdash; when you register, verify your phone by OTP, log in, edit your profile, create or edit a listing or reel, save a listing, chat, buy a plan, report a reel, or contact support.</li>
+    <li><strong>Automatically from your app session</strong> &mdash; your IP address and request metadata when your app calls our API, and your FCM push token when your device registers for notifications.</li>
+    <li><strong>From Firebase Authentication</strong> &mdash; the confirmation that a phone number was successfully verified by OTP, together with the anti-abuse checks Firebase performs (on Android this uses Google Play Integrity; on iOS it uses Apple push-based or reCAPTCHA verification).</li>
+    <li><strong>From Google Places and Google Geocoding</strong>, through our servers &mdash; the address suggestions shown to you while you are typing your Area, so you can pick one.</li>
+    <li><strong>From Apple</strong> &mdash; on iPhone and iPad, the signed In-App Purchase transaction for a plan or boost you buy: the product, its transaction identifiers, price, currency and date.</li>
+    <li><strong>From Razorpay</strong> &mdash; on Android, the outcome of a payment, the order and payment identifiers, and the plan you paid for.</li>
+    <li><strong>From other users</strong> &mdash; if another user reports you or one of your reels, or messages you in chat.</li>
+  </ul>
+
+  <!-- 5 -->
+  <h2 id="purposes"><span class="num">5.</span> Why we use your data and our legal basis</h2>
+
+  <p>
+    Under the DPDP Act we process your personal data on the basis of the <strong>consent</strong> you give
+    when you accept this notice at registration, and on the basis of <strong>certain legitimate uses</strong>
+    permitted by the Act (for example, complying with a legal obligation or responding to a
+    request you have voluntarily made). Where the GDPR or UK GDPR applies, the corresponding legal
+    bases are given below.
+  </p>
+
+  <ul>
+    <li>
+      <strong>To create and run your account</strong> &mdash; registration, OTP verification, login, password
+      reset, keeping you signed in.<br>
+      <em>Legal basis (GDPR): performance of a contract with you.</em>
+    </li>
+    <li>
+      <strong>To let you publish listings and reels and to show them to buyers</strong> &mdash; storing,
+      transcoding, watermarking and serving your video and listing content, and ranking it in the feed
+      and in search.<br>
+      <em>Legal basis: performance of a contract.</em>
+    </li>
+    <li>
+      <strong>To show you relevant listings</strong> &mdash; using your State, Area, chosen categories and
+      search terms.<br>
+      <em>Legal basis: performance of a contract; legitimate interests in providing a useful marketplace.</em>
+    </li>
+    <li>
+      <strong>To generate an AI script and an AI voiceover when you ask for one</strong> &mdash; sending the
+      listing text you supply to our servers, which forward it to Google Gemini, and the resulting script
+      to our servers, which forward it to Sarvam AI.<br>
+      <em>Legal basis: consent, given by your act of requesting the generation; performance of a contract.</em>
+    </li>
+    <li>
+      <strong>To operate buyer&ndash;seller chat</strong> &mdash; delivering, storing and syncing your messages.<br>
+      <em>Legal basis: performance of a contract.</em>
+    </li>
+    <li>
+      <strong>To send push notifications</strong> &mdash; new messages, activity on your listings, and service
+      announcements, delivered through Firebase Cloud Messaging and shown through the app&rsquo;s
+      notification channel.<br>
+      <em>Legal basis: consent (you may withdraw it in your device settings at any time); performance of a contract for transactional notifications.</em>
+    </li>
+    <li>
+      <strong>To take payment for subscription plans and reel boosts</strong> &mdash; checking the Apple
+      In-App Purchase transaction (iPhone and iPad) or creating an order with Razorpay (Android), recording
+      the result, and giving you the plan you paid for.<br>
+      <em>Legal basis: performance of a contract; compliance with tax and accounting law.</em>
+    </li>
+    <li>
+      <strong>To keep the marketplace safe</strong> &mdash; reviewing reports about reels, investigating fraud,
+      scams, harassment, copyright complaints and abuse, and removing content or accounts that break
+      our Terms.<br>
+      <em>Legal basis: legitimate interests in protecting users and the service; compliance with a legal obligation.</em>
+    </li>
+    <li>
+      <strong>To answer you</strong> &mdash; handling your Help &amp; Support request, your grievance, and your
+      data-rights requests.<br>
+      <em>Legal basis: performance of a contract; compliance with a legal obligation.</em>
+    </li>
+    <li>
+      <strong>To secure and maintain the service</strong> &mdash; rate limiting, blocking abuse, debugging, backup
+      and restore.<br>
+      <em>Legal basis: legitimate interests; compliance with a legal obligation.</em>
+    </li>
+    <li>
+      <strong>To comply with law</strong> &mdash; responding to lawful requests from a court, regulator or law
+      enforcement authority, and meeting statutory record-keeping duties.<br>
+      <em>Legal basis: compliance with a legal obligation.</em>
+    </li>
+  </ul>
+
+  <p>
+    We do not use your personal data to make any decision about you that is fully automated and that
+    produces a legal effect or a similarly significant effect on you.
+  </p>
+
+  <p>
+    <strong>Withdrawing consent.</strong> Where we rely on your consent, you may withdraw it at any time, and
+    withdrawing it must be as easy as giving it. You can withdraw consent by turning off the relevant
+    permission on your device, by deleting your account in the app, or by writing to
+    reelbharatapp@gmail.com. Withdrawal does not affect processing carried out before
+    the withdrawal, and it does not affect processing we are legally required to continue. If you
+    withdraw consent that is necessary for a feature, that feature will stop working &mdash; for example,
+    without a verified phone number you cannot sign in.
+  </p>
+
+  <!-- 6 -->
+  <h2 id="device-access"><span class="num">6.</span> Camera, microphone and photo library</h2>
+
+  <p>
+    To create a reel, the app asks your operating system for access to the camera, the microphone and
+    your photo library. On iOS these are declared as
+    <span class="tok">NSCameraUsageDescription</span>, <span class="tok">NSMicrophoneUsageDescription</span>,
+    <span class="tok">NSPhotoLibraryUsageDescription</span> and
+    <span class="tok">NSPhotoLibraryAddUsageDescription</span>. On Android the app also asks to post
+    notifications, and on older Android versions (API 29 and below) to write to shared storage so a
+    finished reel can be saved.
+  </p>
+
+  <p>Precisely what happens:</p>
+  <ul>
+    <li><strong>Camera and microphone</strong> are used <em>on your device</em> to record a video when you choose to record one, and to capture its audio.</li>
+    <li><strong>Photo library read access</strong> is used <em>on your device</em> so you can pick an existing video or image. We do not scan, index or read the rest of your library, and nothing is uploaded merely because you granted the permission.</li>
+    <li><strong>Photo library add access</strong> is used to save a finished reel back to your device gallery when you ask to save it.</li>
+    <li><strong>Editing</strong> &mdash; trimming, merging the voiceover with the video, adding subtitles and applying the watermark &mdash; is performed on your device.</li>
+    <li>
+      <strong>Your video is uploaded to our servers only when you publish the reel or submit the listing.</strong>
+      If you record or pick a video and then abandon the flow without publishing, that video is not sent to us.
+    </li>
+  </ul>
+
+  <p>
+    You can withdraw any of these permissions at any time in your device settings. The corresponding
+    feature will then stop working until you grant it again.
+  </p>
+
+  <!-- 7 -->
+  <h2 id="public-content"><span class="num">7.</span> What is public on ReelBharat</h2>
+
+  <div class="warn">
+    <p>
+      <strong>Anything you publish is public.</strong> ReelBharat is a public marketplace. A published reel or
+      listing can be viewed by any user of the app, can be shared outside the app by anyone who can see
+      it, and can be copied, recorded or re-posted by third parties beyond our control. Once content
+      has been shared onward, we cannot retrieve or delete those copies.
+    </p>
+  </div>
+
+  <p>The following are visible to other users:</p>
+  <ul>
+    <li>Your reel video and its audio, including the AI voiceover if you used one, and any subtitles.</li>
+    <li>Your listing title, description, price, category and category fields.</li>
+    <li>Your display name or business name, your profile photo, and your State and Area.</li>
+    <li>Your other listings and reels, through your user reels page.</li>
+  </ul>
+
+  <p>
+    <strong>Please think before you film.</strong> Whatever appears or is spoken in your video becomes public &mdash;
+    including your own face or voice, anybody else&rsquo;s face or voice, a phone number, a shop board, a
+    house number, a vehicle number plate, a document, or a street address you show or read out. Do not
+    film other people without their agreement. Do not include children in a reel. Do not show
+    identity documents, bank cards or any other sensitive information.
+  </p>
+
+  <p>
+    You remain responsible for the content you publish. If you believe a reel infringes your rights or
+    breaks our rules, use the <strong>Report reel</strong> option on the reel in the feed, or write to
+    reelbharatapp@gmail.com. You can remove your own listings and reels from
+    <span class="path">My Listings</span>.
+  </p>
+
+  <!-- 8 -->
+  <h2 id="chat"><span class="num">8.</span> Chat messages between buyers and sellers</h2>
+
+  <ul>
+    <li>Chat is a one-to-one conversation between a buyer and a seller, delivered in real time over a Socket.IO connection to our own server at <span class="tok">api.reelbharat.com</span>.</li>
+    <li>Messages are <strong>transmitted over an encrypted TLS connection</strong> and are <strong>stored on our servers</strong> so that your conversation history is there when you reopen the app on the same or another device.</li>
+    <li><strong>Chat is not end-to-end encrypted.</strong> Because messages are stored on our servers, authorised ReelBharat staff can technically access them. We access chat content only where it is necessary &mdash; to investigate a report or a fraud or safety complaint, to fix a technical fault, or to comply with a lawful order. We do not read chats to profile you or to sell anything to you.</li>
+    <li>The person you are chatting with keeps their own copy of the conversation. Deleting your account does not delete the copy held in the other person&rsquo;s conversation history.</li>
+    <li>Never send your password, an OTP, a card number, a CVV or a UPI PIN in chat. ReelBharat will never ask you for any of these.</li>
+  </ul>
+
+  <p>
+    To deal with an abusive user, open the chat, tap the menu at the top right and choose
+    <strong>Report user</strong> or <strong>Block user</strong>. A report sends us the reason you choose, any
+    details you add and the conversation it came from, so that we can act on the account. You can also use
+    <strong>Report reel</strong> on one of their reels, or contact us at reelbharatapp@gmail.com.
+  </p>
+
+  <!-- 9 -->
+  <h2 id="ai-features"><span class="num">9.</span> AI script generation and AI voiceover</h2>
+
+  <p>
+    When you create a reel you may ask ReelBharat to write a spoken script for you and to speak that
+    script in a synthetic voice. These are the only AI features in the app, and they run only when you
+    ask for them.
+  </p>
+
+  <h3 id="ai-gemini">9.1 Script generation &mdash; Google Gemini</h3>
+  <p>
+    When you tap to generate a script, the app sends the following to our servers, which forward it to the
+    <strong>Google Gemini API</strong> at <span class="tok">generativelanguage.googleapis.com</span>:
+    the product or seller <strong>name</strong> you entered, the <strong>address or area text</strong> you entered,
+    the <strong>details or description</strong> you entered, the <strong>category</strong> and its category-specific
+    field values, the <strong>reel duration</strong>, the chosen <strong>voice gender</strong>, and the chosen
+    <strong>script language</strong> (English, Hindi or Gujarati). Gemini returns a script, which is then shown
+    to you and used for your reel.
+  </p>
+
+  <h3 id="ai-sarvam">9.2 Voiceover &mdash; Sarvam AI</h3>
+  <p>
+    When you generate the voiceover, the app sends the <strong>text of that script</strong>, the chosen
+    <strong>speaker voice</strong> and the <strong>language code</strong> (en-IN, hi-IN or gu-IN) to our
+    servers, which forward them to <strong>Sarvam AI</strong> at <span class="tok">api.sarvam.ai</span>.
+    Sarvam AI returns synthesised speech audio, which our servers pass back to the app. That audio is
+    merged with your video on your device.
+  </p>
+
+  <div class="warn">
+    <p>
+      <strong>Do not put sensitive personal information into an AI prompt.</strong> Everything you type into the
+      name, address and details fields for a generated reel is sent to our servers, which forward it to
+      Google and, in the form of the resulting script, to Sarvam AI; they process it under <em>their</em>
+      terms and privacy policies. Do not enter another person&rsquo;s personal details, an identity or ID number, bank or card
+      details, a health condition, a password, or anything else you would not want a third-party AI
+      provider to process. Remember that the generated script becomes the spoken audio of a
+      <strong>public</strong> reel.
+    </p>
+  </div>
+
+  <ul>
+    <li>Neither the script generator nor the voiceover generator uses your ReelBharat identity, phone number, chat history or purchase history. Only the fields listed above are sent.</li>
+    <li>The generated script and audio become part of your reel, and are stored and published exactly like the rest of your user content.</li>
+    <li>We do not use your prompts or your content to train any AI model of our own, and we do not build an advertising or behavioural profile from them. What Google and Sarvam AI do with data submitted to their APIs is governed by their own terms, linked in section&nbsp;<a href="#third-parties">12</a>.</li>
+    <li>AI output can be wrong, exaggerated or unsuitable. You are responsible for reviewing the script before you publish it, and you remain responsible for the accuracy and legality of the claims in your reel.</li>
+  </ul>
+
+  <!-- 10 -->
+  <h2 id="payments"><span class="num">10.</span> Payments, subscriptions and boosts</h2>
+
+  <p>
+    ReelBharat offers paid <strong>subscription plans</strong> and paid <strong>reel boost plans</strong> that promote a
+    listing. Who processes the payment depends on the device you buy on. Plans are one-time purchases for
+    the fixed period (or number of reels) shown on the plan and <strong>do not renew automatically</strong>;
+    boosts are one-time purchases too.
+  </p>
+
+  <h3 id="payments-apple">10.1 On iPhone and iPad</h3>
+  <ul>
+    <li>Plans and boosts are bought <strong>only through Apple In-App Purchase</strong> and are <strong>billed by Apple</strong> to your Apple Account.</li>
+    <li>Your payment method is held by Apple. <strong>ReelBharat never receives your card, UPI or bank details.</strong></li>
+    <li>After you buy, the app sends us the transaction record Apple signed. We check Apple&rsquo;s signature and keep the product, the transaction identifiers, the price, the currency and the date, so that we can give you what you bought and never credit the same purchase twice.</li>
+    <li><strong>Refunds for Apple purchases are handled by Apple</strong>, at <a href="https://reportaproblem.apple.com">reportaproblem.apple.com</a>.</li>
+  </ul>
+
+  <h3 id="payments-android">10.2 On Android</h3>
+  <ul>
+    <li>Payments are processed by <strong>Razorpay Software Private Limited</strong> in Indian Rupees (INR).</li>
+    <li>When you choose a plan, our server creates a payment order with Razorpay and returns the order details to your app.</li>
+    <li>Razorpay&rsquo;s own checkout is then opened. <strong>Your card number, CVV, expiry date, UPI ID and UPI PIN, net-banking credentials and any bank OTP are entered inside Razorpay&rsquo;s interface and are transmitted directly to Razorpay. They are never sent to, seen by, or stored by ReelBharat.</strong></li>
+    <li>To help you complete checkout faster, your name, phone number and email address (where available) may be pre-filled into the Razorpay checkout form.</li>
+    <li>Razorpay is an independent controller of the payment data it collects and is regulated as a payment aggregator by the Reserve Bank of India. Its privacy policy is linked in section&nbsp;<a href="#third-parties">12</a>.</li>
+  </ul>
+
+  <p>
+    On either platform, what we store is the record of the transaction: the plan, the amount, the currency,
+    the transaction or order identifiers, the status, and the date. We keep these records for as long as tax
+    and accounting law requires &mdash; see section&nbsp;<a href="#retention">14</a>.
+  </p>
+
+  <!-- 11 -->
+  <h2 id="no-tracking"><span class="num">11.</span> No advertising, no cross-app tracking, no sale of data</h2>
+
+  <p>We want to be unambiguous about this, because it determines our App Store privacy labels:</p>
+
+  <ul>
+    <li><strong>We do not sell your personal data</strong> and we do not rent, trade or otherwise make it available to data brokers.</li>
+    <li><strong>The app contains no third-party advertising SDK and shows no third-party advertisements.</strong> The only promotion in the app is a ReelBharat boost, which raises the visibility of a seller&rsquo;s own reel inside ReelBharat.</li>
+    <li><strong>The app contains no analytics SDK, no attribution SDK and no crash-reporting SDK.</strong> Firebase Analytics is not integrated. We use Firebase only for phone-number authentication and for push notifications.</li>
+    <li><strong>We do not access your advertising identifier</strong> (IDFA on iOS, GAID on Android) and we do not fingerprint your device.</li>
+    <li><strong>We do not track you across apps or websites owned by other companies.</strong> Because there is no such tracking, the app does not present the Apple App Tracking Transparency prompt, and our App Store privacy label for &ldquo;Data Used to Track You&rdquo; is <strong>None</strong>.</li>
+  </ul>
+
+  <!-- 12 -->
+  <h2 id="third-parties"><span class="num">12.</span> Service providers we share data with</h2>
+
+  <p>
+    We share personal data only with the providers below, only for the purpose stated, and only to the
+    extent needed for that purpose. Each is engaged as a processor or, where noted, acts as an
+    independent controller for its own regulated activity.
+  </p>
+
+  <div class="party">
+    <span class="who">ReelBharat backend and media servers &mdash; <span class="tok">api.reelbharat.com</span></span>
+    Our own infrastructure. It holds your account record, listings, reels and media, chat messages,
+    purchase records, support requests and reports, and it runs the Socket.IO chat service. Hosting and
+    infrastructure vendors acting for us are bound by confidentiality and data-protection obligations.
+  </div>
+
+  <div class="party">
+    <span class="who">Firebase Authentication (Google) &mdash; Firebase project <span class="tok">reel-bharat-407fb</span></span>
+    Receives your <strong>phone number</strong> in order to send and verify the OTP that proves the number is
+    yours, together with the anti-abuse signals Firebase needs (Google Play Integrity on Android; Apple
+    push or reCAPTCHA verification on iOS). Shared because phone verification is how we keep fake
+    accounts out.
+    <a href="https://firebase.google.com/support/privacy">Firebase privacy</a> &middot;
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+  </div>
+
+  <div class="party">
+    <span class="who">Firebase Cloud Messaging (Google)</span>
+    Receives your <strong>device push token</strong> and the notification payload so that a notification can be
+    delivered to your device (for example, a new chat message). Shared because push delivery cannot
+    happen without it. Notifications are shown through the app&rsquo;s local notification channel
+    <span class="tok">reelbharat_default</span>.
+    <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>
+  </div>
+
+  <div class="party">
+    <span class="who">Google Gemini API (Google)</span>
+    Receives, from our servers, the <strong>listing text you submit for script generation</strong> &mdash; name,
+    address text, details, category fields, duration, language and voice gender. Shared because that is the input the model
+    needs to write your reel script. See section&nbsp;<a href="#ai-features">9</a>.
+    <a href="https://ai.google.dev/gemini-api/terms">Gemini API terms</a> &middot;
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+  </div>
+
+  <div class="party">
+    <span class="who">Sarvam AI</span>
+    Receives, from our servers, the <strong>text of your generated script</strong> plus the selected voice and
+    language code, and returns synthesised speech. Shared because that is the input required to produce your voiceover.
+    <a href="https://www.sarvam.ai/privacy-policy">Sarvam AI Privacy Policy</a>
+  </div>
+
+  <div class="party">
+    <span class="who">Google Places API and Google Geocoding API (Google)</span>
+    Receives, from our servers, the <strong>partial address text you type</strong> while choosing your Area or
+    State, and the city and state you pick, in order to return matching place suggestions. Shared so that Area and State values are consistent and
+    searchable. No device location is sent, because the app holds no location permission.
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
+  </div>
+
+  <div class="party">
+    <span class="who">Apple In-App Purchase (iPhone and iPad)</span>
+    Processes the payment when you buy a plan or a boost on iPhone or iPad, using the payment method in
+    your Apple Account. Apple gives the app a signed record of the purchase (product, transaction
+    identifiers, price, currency and date), which the app sends to our server so that we can activate what
+    you bought. We do not send Apple your ReelBharat account details.
+    <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>
+  </div>
+
+  <div class="party">
+    <span class="who">Razorpay Software Private Limited (Android)</span>
+    Receives your <strong>payment instrument details directly from you inside its own checkout</strong>, plus the
+    order amount and, for convenience, your name, phone number and email for pre-filling. Shared
+    because Razorpay processes the payment; it acts as an independent controller for that activity and
+    is an RBI-regulated payment aggregator.
+    <a href="https://razorpay.com/privacy/">Razorpay Privacy Policy</a>
+  </div>
+
+  <div class="party">
+    <span class="who">Google Play (Android) and Apple App Store (iOS)</span>
+    Distribute the app and handle app updates. They do not receive your ReelBharat account data from us.
+    <a href="https://policies.google.com/privacy">Google Privacy Policy</a> &middot;
+    <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>
+  </div>
+
+  <p>We may additionally disclose personal data:</p>
+  <ul>
+    <li>to a court, regulator, police or other authority where we are legally required to do so, or where disclosure is necessary to establish, exercise or defend a legal claim;</li>
+    <li>to our professional advisers (lawyers, auditors, accountants) under a duty of confidentiality; and</li>
+    <li>to a successor entity in a merger, acquisition or restructuring, in which case this policy will continue to apply to your data until you are given notice of any change.</li>
+  </ul>
+
+  <!-- 13 -->
+  <h2 id="transfers"><span class="num">13.</span> International transfers</h2>
+
+  <p>
+    ReelBharat is operated from India and our own servers primarily serve users in India. Some of the
+    providers named above are global and may process data outside India:
+  </p>
+
+  <ul>
+    <li><strong>Google</strong> (Firebase Authentication, Firebase Cloud Messaging, Gemini, Places and Geocoding) may process data on infrastructure located outside India, including in the United States and Europe.</li>
+    <li><strong>Sarvam AI</strong> is an Indian company; its processing is principally in India.</li>
+    <li><strong>Apple</strong> (In-App Purchase on iPhone and iPad) processes payments under its own terms and may do so outside India.</li>
+    <li><strong>Razorpay</strong> (payments on Android) is an Indian company and stores Indian payment data in India as required by the Reserve Bank of India.</li>
+  </ul>
+
+  <p>
+    Under the DPDP Act, transfers outside India are permitted except to any country that the Central
+    Government restricts by notification; if a restriction is notified that affects a provider we use,
+    we will change our arrangements to comply.
+  </p>
+
+  <p>
+    If you are in the European Economic Area, the United Kingdom or Switzerland, transfers of your
+    personal data out of your region are made under an appropriate safeguard &mdash; ordinarily the European
+    Commission&rsquo;s Standard Contractual Clauses (with the UK Addendum where applicable) &mdash; together with
+    the supplementary measures required by those clauses. You may request a copy of the relevant
+    safeguard by writing to reelbharatapp@gmail.com.
+  </p>
+
+  <!-- 14 -->
+  <h2 id="retention"><span class="num">14.</span> How long we keep your data</h2>
+
+  <p>
+    We keep personal data only as long as it is needed for the purpose it was collected for, or for as
+    long as a law requires us to keep it. In practice:
+  </p>
+
+  <ul>
+    <li><strong>Account record</strong> (name, business name, user type, phone number, email, State, Area, profile photo, hashed password) &mdash; for as long as your account is active. After you delete your account, it is erased or irreversibly anonymised within <strong>30 days</strong>, apart from the exceptions below.</li>
+    <li><strong>Listings and reels, and their video and image files</strong> &mdash; until you delete the listing, or until your account is deleted. Media is removed from public access immediately on deletion and purged from backups within the backup cycle described below.</li>
+    <li><strong>Chat messages</strong> &mdash; for as long as the conversation exists for either participant. Your copy is removed when your account is deleted; the other participant&rsquo;s copy of the conversation remains with them.</li>
+    <li><strong>Purchase and invoice records</strong> (plan, amount, order and payment identifiers, status, date) &mdash; retained even after account deletion, for the period required by Indian tax, accounting and company law, which can be up to <strong>8 years</strong> from the end of the relevant financial year.</li>
+    <li><strong>Reports about reels and moderation records</strong> &mdash; up to <strong>3 years</strong>, so that we can act on repeat offenders and defend legal claims.</li>
+    <li><strong>Support requests and grievances</strong> &mdash; up to <strong>3 years</strong> from resolution.</li>
+    <li><strong>Server and security logs</strong> containing IP addresses and request metadata &mdash; ordinarily up to <strong>180 days</strong>, longer only where a specific security or legal investigation requires it.</li>
+    <li><strong>Push token</strong> &mdash; until it is replaced by your device, until you log out, or until your account is deleted.</li>
+    <li><strong>Backups</strong> &mdash; encrypted backups may contain deleted data for a short additional period until they roll off on their normal schedule, ordinarily within <strong>90 days</strong>. Restored data is re-deleted.</li>
+  </ul>
+
+  <p>
+    Where we are required to keep something after account deletion, we keep the minimum necessary and
+    do not use it for any other purpose.
+  </p>
+
+  <!-- 15 -->
+  <h2 id="security"><span class="num">15.</span> How we protect your data</h2>
+
+  <p>
+    We follow reasonable security practices and procedures as required by Rule 8 of the SPDI Rules and
+    by the security-safeguards obligation in the DPDP Act. Our measures include:
+  </p>
+
+  <ul>
+    <li>All traffic between the app and our API, and all Socket.IO chat traffic, is carried over <strong>HTTPS / TLS</strong>. On iOS, App Transport Security is enforced (arbitrary cleartext loads are disabled).</li>
+    <li><strong>Passwords are stored hashed</strong> on our servers, never in readable form. Nobody at ReelBharat can read your password.</li>
+    <li>API access requires a <strong>bearer authentication token</strong> issued to your signed-in session; requests without a valid token are rejected.</li>
+    <li>Phone numbers are <strong>verified by OTP</strong> through Firebase Authentication, with platform anti-abuse checks, before an account becomes usable.</li>
+    <li><strong>Payment credentials never enter our systems</strong>, which removes an entire class of risk (see section&nbsp;<a href="#payments">10</a>).</li>
+    <li>Administrative access to production data is <strong>restricted to authorised personnel</strong> on a need-to-know basis and is subject to confidentiality obligations.</li>
+    <li>Backups are encrypted, and vendors are engaged under contracts that require them to protect the data we entrust to them.</li>
+  </ul>
+
+  <p>
+    No method of transmission or storage is completely secure. We cannot guarantee absolute security,
+    and you also have a part to play: use a strong, unique password, do not share your password or an
+    OTP with anyone (we will never ask for either), and log out on a device you do not control. If we
+    become aware of a personal data breach affecting you, we will notify you and the Data Protection
+    Board of India, and any other regulator with jurisdiction, as required by law.
+  </p>
+
+  <!-- 16 -->
+  <h2 id="account-deletion"><span class="num">16.</span> Deleting your account and your data</h2>
+
+  <p>You can delete your ReelBharat account yourself, from inside the app. There is no need to email us first.</p>
+
+  <ol>
+    <li>Open the ReelBharat app and make sure you are signed in.</li>
+    <li>Go to the <span class="path">Profile</span> tab.</li>
+    <li>Open <span class="path">Settings</span>.</li>
+    <li>Scroll to the bottom and tap <span class="path">Delete Account</span> (shown in red).</li>
+    <li>Read the confirmation dialog and confirm. Your account deletion request is submitted immediately and you are signed out.</li>
+  </ol>
+
+  <p><strong>What happens when you delete your account:</strong></p>
+  <ul>
+    <li><strong>Your account and profile</strong> &mdash; name, business name, user type, phone number, email, State, Area and profile photo &mdash; are erased or irreversibly anonymised within 30 days. Your login stops working immediately.</li>
+    <li><strong>Your listings and reels</strong> are withdrawn from the feed, from search and from your public user page, and the underlying video and image files are deleted from our storage. Copies that other people already downloaded, screen-recorded or shared outside the app are beyond our control and cannot be recalled.</li>
+    <li><strong>Your chat messages</strong> are removed from your side of the service. The other participant keeps their own copy of the conversation, because it is also their message history.</li>
+    <li><strong>Your saved listings, category preferences and app settings</strong> are deleted.</li>
+    <li><strong>Your push token</strong> is deleted and notifications stop.</li>
+    <li><strong>Purchase and payment records</strong> are retained in the minimum form required by tax and accounting law &mdash; see section&nbsp;<a href="#retention">14</a>. <strong>Deleting your account does not refund an active subscription or an unused boost, and does not cancel a payment already made.</strong> If you want a refund, raise it before deleting, under our <a href="https://api.reelbharat.com/pages/terms">Terms &amp; Conditions</a>.</li>
+    <li><strong>Reports you filed, and reports filed about you</strong>, are retained in the minimum form needed for safety and legal purposes.</li>
+    <li>Data may persist in encrypted backups for a short further period until those backups roll off, as described in section&nbsp;<a href="#retention">14</a>.</li>
+  </ul>
+
+  <p>
+    <strong>Deletion is permanent and cannot be undone.</strong> We cannot restore a deleted account, its listings
+    or its reels.
+  </p>
+
+  <div class="note">
+    <p>
+      <strong>Fallback route.</strong> If you cannot sign in, or the in-app option does not work for you, email
+      reelbharatapp@gmail.com from the email address on your account, or write from any
+      address quoting the <strong>registered mobile number</strong> on the account, with the subject
+      &ldquo;<strong>Delete my ReelBharat account</strong>&rdquo;. We will verify that the request is genuinely yours
+      &mdash; ordinarily by an OTP to the registered number &mdash; and then complete the deletion. You can also
+      use <a href="https://api.reelbharat.com/pages/support">Help &amp; Support</a>.
+    </p>
+  </div>
+
+  <!-- 17 -->
+  <h2 id="your-rights"><span class="num">17.</span> Your rights as a Data Principal</h2>
+
+  <p>Under the DPDP Act you have the following rights, and we honour them for every ReelBharat user:</p>
+
+  <ul>
+    <li><strong>Right to access information</strong> &mdash; to obtain a summary of the personal data we process about you, the processing activities we carry out, and the identities of the other Data Fiduciaries and processors with whom we have shared it.</li>
+    <li><strong>Right to correction and completion</strong> &mdash; to have inaccurate or misleading data corrected, incomplete data completed, and data updated. Most of this you can do yourself from <span class="path">Profile &rarr; Edit Profile</span> (name, business name, email, profile photo, State, Area) and from <span class="path">My Listings</span> for your listings.</li>
+    <li><strong>Right to erasure</strong> &mdash; to have your personal data deleted when it is no longer needed, or when you withdraw the consent it rests on. Use <span class="path">Settings &rarr; Delete Account</span>, or the fallback route in section&nbsp;<a href="#account-deletion">16</a>.</li>
+    <li><strong>Right of grievance redressal</strong> &mdash; to have a readily available means of raising a grievance with us; see section&nbsp;<a href="#grievance">18</a>.</li>
+    <li><strong>Right to nominate</strong> &mdash; to nominate another individual who may exercise these rights on your behalf in the event of your death or your incapacity. To register a nominee, write to our Grievance Officer with the nominee&rsquo;s name and contact details.</li>
+    <li><strong>Right to withdraw consent</strong> &mdash; at any time, as described in section&nbsp;<a href="#purposes">5</a>.</li>
+  </ul>
+
+  <p>
+    If you are in the EEA, the UK or Switzerland, you additionally have the rights to
+    <strong>rectification</strong>, <strong>erasure</strong>, <strong>restriction of processing</strong>,
+    <strong>data portability</strong>, and to <strong>object</strong> to processing based on our legitimate interests, as
+    well as the right to lodge a complaint with your local supervisory authority. We have not appointed
+    a Data Protection Officer because we are not required to; the Grievance Officer named in
+    section&nbsp;<a href="#grievance">18</a> is the contact point for every privacy matter.
+  </p>
+
+  <p><strong>How to exercise a right.</strong></p>
+  <ul>
+    <li>Email reelbharatapp@gmail.com, or use <a href="https://api.reelbharat.com/pages/support">Help &amp; Support</a> in the app (<span class="path">Profile &rarr; Help &amp; Support</span>).</li>
+    <li>Tell us which right you are exercising and give us the <strong>registered mobile number</strong> on your account so we can find it.</li>
+    <li>We will verify that the request really comes from you &mdash; ordinarily by sending an OTP to your registered mobile number. We do this to stop somebody else obtaining or deleting your data.</li>
+    <li>We respond within <strong>30 days</strong>. If a request is unusually complex we will tell you within that period and explain the delay.</li>
+    <li>Exercising your rights is free. We may decline a request that is manifestly unfounded, excessive or repetitive, or where the law requires us to keep the data, and we will always explain why.</li>
+  </ul>
+
+  <p>
+    You must give us information that is accurate and not impersonate anyone else. The DPDP Act makes
+    a Data Principal responsible for not raising false or frivolous grievances.
+  </p>
+
+  <!-- 18 -->
+  <h2 id="grievance"><span class="num">18.</span> Grievance redressal</h2>
+
+  <p>
+    In accordance with the DPDP Act, the SPDI Rules and the Information Technology (Intermediary
+    Guidelines and Digital Media Ethics Code) Rules, 2021, we have appointed a Grievance Officer for
+    complaints about your personal data, about content on ReelBharat, or about how the service has
+    treated you.
+  </p>
+
+  <div class="contact-block">
+    <p><strong>Grievance Officer</strong></p>
+    <p>Name: <span class="tok">reelbharatapp@gmail.com</span></p>
+    <p>Company: RP Solution LLP</p>
+    <p>Address: Ahmedabad, Gujarat, India</p>
+    <p>Email: reelbharatapp@gmail.com</p>
+    <p>Phone: +91 90160 60691</p>
+  </div>
+
+  <p><strong>Our timelines:</strong></p>
+  <ul>
+    <li>We <strong>acknowledge</strong> a grievance within <strong>24 hours</strong> of receiving it.</li>
+    <li>We <strong>resolve</strong> it within <strong>15 days</strong> of receipt.</li>
+    <li>Complaints about content that is unlawful, obscene, impersonating, or that exposes a private part of a person, are acted on within <strong>72 hours</strong> of a valid complaint.</li>
+    <li>Requests to exercise a data-protection right are answered within <strong>30 days</strong> (section&nbsp;<a href="#your-rights">17</a>).</li>
+  </ul>
+
+  <p>
+    Please include your registered mobile number, a description of the issue, and &mdash; for a content
+    complaint &mdash; enough detail to identify the reel or the user.
+  </p>
+
+  <p>
+    <strong>If you are not satisfied with our response</strong>, you may complain to the
+    <strong>Data Protection Board of India</strong> under the DPDP Act. If you are in the EEA or the UK, you may
+    complain to your local data protection supervisory authority. Nothing in this policy limits your
+    right to do so.
+  </p>
+
+  <!-- 19 -->
+  <h2 id="children"><span class="num">19.</span> Children and the 18+ requirement</h2>
+
+  <ul>
+    <li><strong>ReelBharat is not intended for children.</strong> The service is offered only to individuals aged <strong>18 years or older</strong>, who are able to enter into a binding contract, to publish commercial listings and to make payments.</li>
+    <li>We do not knowingly collect personal data from anyone under 18. We do not create an account for anyone we know to be a child.</li>
+    <li>Under the DPDP Act, processing the personal data of a child requires <strong>verifiable consent from a parent or lawful guardian</strong>. Because we do not offer the service to under-18s, we do not seek such consent; instead, if we learn that an account belongs to a child, we will <strong>disable that account and delete the associated personal data</strong>.</li>
+    <li>We do not carry out tracking or behavioural monitoring of children, and we do not target advertising at children &mdash; indeed we run no advertising at all (section&nbsp;<a href="#no-tracking">11</a>).</li>
+    <li><strong>Do not feature a child in a reel.</strong> Publishing a video containing an identifiable child is a breach of our Terms and we will remove it.</li>
+    <li>If you are a parent or guardian and you believe a child has created an account or appears in a reel, write to reelbharatapp@gmail.com and we will act promptly.</li>
+  </ul>
+
+  <!-- 20 -->
+  <h2 id="storage"><span class="num">20.</span> Cookies, local storage and on-device data</h2>
+
+  <p><strong>The app.</strong> ReelBharat is a native mobile app, not a website, and it uses no advertising cookies and no cross-site tracking technology. It stores a small amount of data locally on your device using the platform&rsquo;s standard preference storage:</p>
+
+  <ul>
+    <li>your <strong>authentication token and cached profile record</strong>, so you stay signed in;</li>
+    <li>your <strong>theme preference</strong> (light, dark or follow-system);</li>
+    <li>your <strong>recent searches</strong>, which you can clear from the search screen; and</li>
+    <li>cached video and image files, so the feed plays smoothly and uses less of your mobile data.</li>
+  </ul>
+
+  <p>
+    This local data stays on your device. Logging out clears your session, and uninstalling the app
+    removes the app&rsquo;s local storage. Uninstalling does <em>not</em> delete your account from our servers &mdash;
+    for that, use <span class="path">Settings &rarr; Delete Account</span> (section&nbsp;<a href="#account-deletion">16</a>).
+  </p>
+
+  <p>
+    <strong>These policy pages.</strong> This Privacy Policy page, the Terms &amp; Conditions page and the support
+    page are plain static documents. They set <strong>no cookies</strong>, load <strong>no third-party scripts,
+    fonts or images</strong>, and run <strong>no analytics</strong>. When you open them inside the app they are rendered
+    in a WebView, and our web server records only the ordinary access-log information described in
+    section&nbsp;<a href="#data-technical">3.8</a>.
+  </p>
+
+  <!-- 21 -->
+  <h2 id="changes"><span class="num">21.</span> Changes to this policy</h2>
+
+  <p>
+    We may update this policy when the app changes, when we add or replace a service provider, or when
+    the law changes. The current version is always available in the app at
+    <span class="path">Profile &rarr; Privacy Policy</span> and at
+    <a href="https://api.reelbharat.com/pages/privacy-policy">https://api.reelbharat.com/pages/privacy-policy</a>.
+  </p>
+
+  <p>
+    The &ldquo;Last updated&rdquo; date at the top of this page tells you when it last changed. If a change is
+    significant &mdash; for example, a new purpose, a new category of data, or a new recipient &mdash; we will
+    give you prominent notice in the app before it takes effect and, where the law requires it, ask for
+    your fresh consent. Continuing to use ReelBharat after a change takes effect means the updated
+    policy applies to you.
+  </p>
+
+  <!-- 22 -->
+  <h2 id="contact"><span class="num">22.</span> How to contact us</h2>
+
+  <p>For any question about this policy or about your personal data:</p>
+
+  <div class="contact-block">
+    <p><strong>RP Solution LLP</strong> &mdash; operator of ReelBharat</p>
+    <p>Registered address: Ahmedabad, Gujarat, India</p>
+    <p>Email: reelbharatapp@gmail.com</p>
+    <p>Phone: +91 90160 60691</p>
+    <p>Grievance Officer: <span class="tok">reelbharatapp@gmail.com</span></p>
+    <p>In-app: <span class="path">Profile &rarr; Help &amp; Support</span>, or <a href="https://api.reelbharat.com/pages/support">https://api.reelbharat.com/pages/support</a></p>
+  </div>
+
+  <p>
+    App identifier: <span class="tok">com.reelbharat.app</span> (Google Play and Apple App Store).
+    The App Store listing is published by RP Solution LLP.
+  </p>
+
+  <p>
+    This policy is governed by the laws of India. Subject to your statutory right to approach the Data
+    Protection Board of India or, where applicable, your local supervisory authority, the courts at
+    Ahmedabad have jurisdiction over disputes arising out of it.
+  </p>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>ReelBharat</strong> &mdash; India&rsquo;s Own Reel Market. Made in India.</p>
+    <p>Privacy Policy last updated: 1 August 2026</p>
+    <ul>
+      <li><a href="https://api.reelbharat.com/pages/privacy-policy">Privacy Policy</a></li>
+      <li><a href="https://api.reelbharat.com/pages/terms">Terms &amp; Conditions</a></li>
+      <li><a href="https://api.reelbharat.com/pages/support">Help &amp; Support</a></li>
+    </ul>
+    <p>&copy; RP Solution LLP. All rights reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>

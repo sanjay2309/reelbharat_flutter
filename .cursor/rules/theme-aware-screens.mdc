@@ -1,0 +1,37 @@
+# Theme-aware screens (Light / Dark) — apply to ALL new screens
+
+When adding any **new screen**, follow these rules so it works correctly in both **light** and **dark** theme (same as existing screens).
+
+## 1. Scaffold & layout
+- **Scaffold:** `backgroundColor: Theme.of(context).scaffoldBackgroundColor`
+- **Body:** Prefer `SafeArea` → `MobileLayout` → content. Do **not** hardcode `Colors.white` or `AppColors.background` for full-screen background.
+
+## 2. Theme-aware colors (use `theme_ext.dart`)
+- **Text:** `context.themeFg` for primary text, `context.themeMutedFg` for secondary/muted
+- **Containers / cards / input fill:** `context.themeSurface`
+- **Borders / dividers:** `context.themeOutline`
+- **Import:** `import '../core/theme/theme_ext.dart';` (adjust path as per screen location)
+
+Do **not** use `AppColors.foreground`, `AppColors.card`, `AppColors.border`, or `AppColors.mutedForeground` for UI that should change with theme (use theme getters above). Keep `AppColors.primary`, `AppColors.destructive` for buttons/brand.
+
+## 3. Back button
+- Use **`BackButtonApp`** from `../core/widgets/back_button_app.dart`. It is already theme-aware (box + icon in light and dark). Do not create a custom back button with hardcoded colors.
+
+## 4. Input fields (TextField / TextFormField)
+- **fillColor:** `context.themeSurface` (so input box is visible in dark mode)
+- **hintStyle:** include `backgroundColor: Colors.transparent` and use `context.themeMutedFg` for hint color
+- **Borders:** `context.themeOutline` for enabled, `AppColors.primary` for focused
+- **Text style:** `context.themeFg` for typed text
+
+## 5. Search / custom input boxes
+- If you wrap a `TextField` in a `Container`, set the Container's color to `context.themeSurface` and use `filled: true, fillColor: Colors.transparent` in `InputDecoration` so no extra patch shows behind the hint.
+
+## 6. Dialogs & bottom sheets
+- Use `Theme.of(context).colorScheme.surface` or `context.themeSurface` for dialog/sheet background; use `context.themeFg` / `context.themeMutedFg` for text so they adapt in dark mode.
+
+## 7. Theme persistence
+- User choice (Light/Dark/System) is saved in `ThemeProvider` via SharedPreferences. New screens do not need any extra code; they automatically get the current theme.
+
+---
+
+**Checklist for a new screen:** Scaffold bg from theme → theme_ext for text/surface/outline → BackButtonApp → inputs use themeSurface + transparent hint bg → no hardcoded white/AppColors for adaptive UI.
